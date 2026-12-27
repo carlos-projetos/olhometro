@@ -1,19 +1,19 @@
 # Olhômetro
 
-Repositório público do projeto **Olhômetro**, mantido por Carlos Projetos (`carlos-projetos`) para organizar código, documentação e evolução do projeto.
+Repositório público do projeto **Olhômetro**, mantido por Carlos Projetos (`carlos-projetos`).
 
 ## Estado atual
 
-Estrutura inicial criada. O código-fonte e a documentação detalhada serão acrescentados neste repositório conforme as próximas versões forem publicadas.
+Documentação publicada. **O arquivo de código ainda não foi fornecido/publicado** (revisão de 26/12/2026), portanto ainda não há GitHub Pages nem versão executável para testar.
 
 ## Documentação
 
-- Este `README.md` é o ponto de entrada do projeto.
-- Decisões, instruções de uso e notas de versão devem ser registradas aqui ou em arquivos de documentação versionados no repositório.
+- [`METODOLOGIA.md`](METODOLOGIA.md) — metodologia prevista, critérios de testes de mesa de revisão, usabilidade, confiabilidade, correções e pendência principal.
+- Este `README.md` — ponto de entrada do projeto.
 
 ## Como testar
 
-Ainda não há uma versão executável publicada neste repositório. Quando o código for adicionado, as instruções de instalação e teste serão documentadas nesta seção.
+Quando o código for publicado como `index.html` e o Pages for habilitado (`main` / raiz), o endereço de demonstração e as instruções serão registrados aqui e os testes de abertura, tela estreita e recarregamento serão executados.
 
 ## Autoria
 
@@ -21,4 +21,4 @@ Autoria e manutenção: Carlos Projetos (`carlos-projetos`).
 
 ## Limites e licença
 
-Este repositório é público para consulta, mas nenhuma licença de código aberto foi definida até o momento; todos os direitos permanecem reservados, salvo indicação expressa em contrário. O conteúdo está em evolução, pode mudar sem aviso e deve ser revisado e testado antes de qualquer uso em produção. Não inclua senhas, chaves, dados pessoais ou informações sensíveis em arquivos, issues ou commits.
+Repositório público para consulta, sem licença de código aberto definida até o momento; todos os direitos reservados, salvo indicação expressa em contrário. Não inclua senhas, chaves, dados pessoais ou informações sensíveis em arquivos, issues ou commits.
