@@ -1,24 +1,37 @@
-# Olhômetro
+# Olhômetro Digital — Nova Andradina/MS
 
-Repositório público do projeto **Olhômetro**, mantido por Carlos Projetos (`carlos-projetos`).
+Aplicação pública, gratuita e sem cadastro para consultar informações públicas sobre os 13 vereadores de Nova Andradina/MS, diárias, atuação legislativa, recursos e emendas, despesas da Câmara e fontes oficiais.
 
-## Estado atual
+**Idealizador e criador:** Carlos Eduardo Azevedo Rodrigues  
+**Formação:** Tecnólogo em Gestão da Tecnologia da Informação — UNIFRAN (2017)  
+**Natureza:** iniciativa independente, educativa e não comercial de transparência cidadã. Não é página oficial da Câmara Municipal e não substitui os portais oficiais.
 
-Documentação publicada. **O arquivo de código ainda não foi fornecido/publicado** (revisão de 26/12/2026), portanto ainda não há GitHub Pages nem versão executável para testar.
+## Publicação no GitHub Pages
 
-## Documentação
+Esta pasta é a versão estática corrigida para repositório de projeto do GitHub Pages, por exemplo `https://carlos-projetos.github.io/olhometro/`.
 
-- [`METODOLOGIA.md`](METODOLOGIA.md) — metodologia prevista, critérios de testes de mesa de revisão, usabilidade, confiabilidade, correções e pendência principal.
-- Este `README.md` — ponto de entrada do projeto.
+- CSS, JavaScript, dados, favicon, imagem social e fotos usam caminhos relativos (`./...`).
+- As telas internas usam rotas por fragmento (`#/vereadores`, `#/diarias`, `#/vereadores/<slug>`), sem depender de redirecionamento do servidor.
+- Os 13 perfis são gerados a partir de `dados.json`; as 13 fotos ficam em `vereadores/`.
+- `404.html` converte endereços antigos, como `/olhometro/vereadores/<slug>`, para a rota equivalente com `#`.
 
-## Como testar
+Para publicar, envie **todos os arquivos desta pasta** para a raiz do repositório, mantendo a pasta `vereadores/`, e habilite GitHub Pages a partir da branch principal/raiz. Não envie somente o ZIP: o GitHub Pages não executa o site de dentro de um arquivo compactado.
 
-Quando o código for publicado como `index.html` e o Pages for habilitado (`main` / raiz), o endereço de demonstração e as instruções serão registrados aqui e os testes de abertura, tela estreita e recarregamento serão executados.
+## Estrutura
 
-## Autoria
+- `index.html` — estrutura e navegação principal.
+- `app.js` — rotas, telas, filtros e consulta pública ao SAPL.
+- `styles.css` — apresentação responsiva.
+- `dados.json` — retrato local conferido em 20/12/2026, incluindo os 13 vereadores.
+- `vereadores/*.jpg` — fotos dos 13 perfis.
+- `favicon.svg` e `og.jpg` — identidade e compartilhamento.
+- `404.html` — compatibilidade com endereços antigos no GitHub Pages.
+- `METODOLOGIA.md` — método, limites, usabilidade, confiabilidade e testes.
 
-Autoria e manutenção: Carlos Projetos (`carlos-projetos`).
+## Fontes e limites
 
-## Limites e licença
+A atuação legislativa é consultada na API pública do SAPL ao abrir a tela correspondente. Diárias, despesas, recursos e demais totais locais são um retrato de 20/12/2026, com fonte pública clicável nos blocos exibidos. Informação não localizada não é tratada como zero. Pedido de recurso não é somado como recurso recebido. Divergências entre fontes permanecem sinalizadas para conferência.
 
-Repositório público para consulta, sem licença de código aberto definida até o momento; todos os direitos reservados, salvo indicação expressa em contrário. Não inclua senhas, chaves, dados pessoais ou informações sensíveis em arquivos, issues ou commits.
+## Uso
+
+Uso educacional e de transparência cidadã, sem fins lucrativos, mantendo a autoria e o crédito. É proibido vender o acesso ou apresentar esta iniciativa como página oficial.

@@ -1,0 +1,1321 @@
+{
+ "vereadores": [
+  {
+   "slug": "adelar-belo",
+   "sapl_id": 29,
+   "autor_sapl": 55,
+   "nome_completo": "ADELAR BELO",
+   "nome_parlamentar": "Adelar Belo",
+   "partido_sigla": "PT",
+   "partido_nome": "Partido dos Trabalhadores",
+   "filiacao_desde": "2020-03-27",
+   "profissao": "Produtor rural",
+   "escolaridade": "Ensino médio completo",
+   "biografia": "Adelar Belo é natural de Boa Vista da Aparecida (PR). Mudou-se para Nova Andradina e para Nova Casa Verde em 2001. Agricultor, trabalhou na Sala da Cidadania, por meio do Incra. Eleito vereador pelo PT em 2024, para o primeiro mandato. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "adelarbelo@novaandradina.ms.leg.br",
+   "foto": "./vereadores/adelar-belo.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/29/whatsapp_image_2025-10-23_at_10.28.44.jpeg",
+   "votos_tse": 609,
+   "votos_sapl": 609,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": null,
+   "cargo_mesa_periodo": null,
+   "cargo_mesa_fonte": null,
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/29",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "alemao-da-semente",
+   "sapl_id": 17,
+   "autor_sapl": 41,
+   "nome_completo": "ALESSANDRO MOREIRA CHAVES",
+   "nome_parlamentar": "Alemão da Semente",
+   "partido_sigla": "PSDB",
+   "partido_nome": "Partido da Social Democracia Brasileira",
+   "filiacao_desde": "2024-04-01",
+   "profissao": "Comerciante",
+   "escolaridade": "Ensino fundamental incompleto",
+   "biografia": "Alessandro Moreira Chaves, conhecido como Alemão da Semente, é natural de Nova Andradina. Comerciante no ramo de sementes de pastagens. Eleito vereador pelo PDT em 2020, com 694 votos, e reeleito em 2024 pelo PSDB, com 1.024 votos. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "alemaodasemente@novaandradina.ms.leg.br",
+   "foto": "./vereadores/alemao-da-semente.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/17/whatsapp_image_2025-10-23_at_10.12.54.jpeg",
+   "votos_tse": 1024,
+   "votos_sapl": 1024,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": "2º vice-presidente",
+   "cargo_mesa_periodo": "Sessão legislativa de 2026 da 16ª legislatura (2025–2028), conforme SAPL",
+   "cargo_mesa_fonte": "https://sapl.novaandradina.ms.leg.br/api/parlamentares/composicaomesa/",
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/17",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "deildo-piscineiro",
+   "sapl_id": 25,
+   "autor_sapl": 22,
+   "nome_completo": "EDEILDO GONÇALVES DOS SANTOS",
+   "nome_parlamentar": "Deildo Piscineiro",
+   "partido_sigla": "PSDB",
+   "partido_nome": "Partido da Social Democracia Brasileira",
+   "filiacao_desde": "2015-09-29",
+   "profissao": "Autônomo",
+   "escolaridade": "Ensino médio completo",
+   "biografia": "Edeildo Gonçalves dos Santos, conhecido como Deildo Piscineiro, é natural de Taquarussu e mora em Nova Andradina desde 1991. Empresário, foi reeleito vereador pelo PSDB para o terceiro mandato. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "deildo@novaandradina.ms.leg.br",
+   "foto": "./vereadores/deildo-piscineiro.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/25/whatsapp_image_2025-10-28_at_10.32.06.jpeg",
+   "votos_tse": 614,
+   "votos_sapl": 614,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": null,
+   "cargo_mesa_periodo": null,
+   "cargo_mesa_fonte": null,
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/25",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "dito-machado",
+   "sapl_id": 30,
+   "autor_sapl": 54,
+   "nome_completo": "JOSÉ BENEDITO DE OLIVEIRA MACHADO",
+   "nome_parlamentar": "Dito Machado",
+   "partido_sigla": "UNIÃO",
+   "partido_nome": "União Brasil",
+   "filiacao_desde": "2024-03-20",
+   "profissao": "Profissional autônomo",
+   "escolaridade": "Ensino médio completo",
+   "biografia": "José Benedito de Oliveira Machado, conhecido como Dito Machado, é natural de Bilac (SP) e mudou-se para Nova Andradina em 1990. Formado em técnico agropecuário. Eleito vereador pelo União Brasil em 2024, para o primeiro mandato. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "ditomachado@novaandradina.ms.leg.br",
+   "foto": "./vereadores/dito-machado.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/30/whatsapp_image_2025-10-23_at_10.39.08.jpeg",
+   "votos_tse": 406,
+   "votos_sapl": 466,
+   "votos_nota": "A apuração das eleições 2024 publicada pelo Estadão, com base no TSE, registra 406 votos. O mandato cadastrado no SAPL registra 466 votos. A divergência está pendente de conferência.",
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": null,
+   "cargo_mesa_periodo": null,
+   "cargo_mesa_fonte": null,
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/30",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "fabio-zanata",
+   "sapl_id": 24,
+   "autor_sapl": 23,
+   "nome_completo": "FABIO ZANATA",
+   "nome_parlamentar": "Fábio Zanata",
+   "partido_sigla": "MDB",
+   "partido_nome": "Movimento Democrático Brasileiro",
+   "filiacao_desde": "2016-03-29",
+   "profissao": "Professor e advogado",
+   "escolaridade": "Superior completo",
+   "biografia": "Fábio Zanata é natural de Dracena (SP). Formado em Matemática, com especialização em ensino superior de Matemática, e em Direito, com especialização em Direito Penal. Professor de carreira, foi diretor da Escola Estadual Fátima Gaiotto Sampaio e secretário municipal de Educação. É presidente da Câmara na sessão legislativa de 2026, conforme o SAPL. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "fabiozanata@novaandradina.ms.leg.br",
+   "foto": "./vereadores/fabio-zanata.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/24/120000971320.jpg",
+   "votos_tse": 466,
+   "votos_sapl": 406,
+   "votos_nota": "A apuração das eleições 2024 publicada pelo Estadão, com base no TSE, registra 466 votos. O mandato cadastrado no SAPL registra 406 votos. A divergência está pendente de conferência.",
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": "Presidente",
+   "cargo_mesa_periodo": "Sessão legislativa de 2026 da 16ª legislatura (2025–2028), conforme SAPL",
+   "cargo_mesa_fonte": "https://sapl.novaandradina.ms.leg.br/api/parlamentares/composicaomesa/",
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/24",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "gabriela-delgado",
+   "sapl_id": 19,
+   "autor_sapl": 24,
+   "nome_completo": "GABRIELA CARNEIRO DELGADO",
+   "nome_parlamentar": "Gabriela Delgado",
+   "partido_sigla": "MDB",
+   "partido_nome": "Movimento Democrático Brasileiro",
+   "filiacao_desde": "2024-04-04",
+   "profissao": "Não informada no SAPL",
+   "escolaridade": "Ensino médio completo",
+   "biografia": "Gabriela Carneiro Delgado é natural de Nova Andradina. Formada em Serviço Social e Gestão Pública. Foi assessora e chefe de gabinete da presidência da Câmara. Eleita vereadora pelo PSB em 2020, com 342 votos, e reeleita em 2024 pelo MDB. É 1ª secretária na sessão legislativa de 2026, conforme o SAPL. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "gabi.delgado@novaandradina.ms.leg.br",
+   "foto": "./vereadores/gabriela-delgado.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/19/whatsapp_image_2025-04-09_at_12.07.49_qLAjIvh.jpeg",
+   "votos_tse": 530,
+   "votos_sapl": 530,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": "1ª secretária",
+   "cargo_mesa_periodo": "Sessão legislativa de 2026 da 16ª legislatura (2025–2028), conforme SAPL",
+   "cargo_mesa_fonte": "https://sapl.novaandradina.ms.leg.br/api/parlamentares/composicaomesa/",
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/19",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "josenildo-ceara",
+   "sapl_id": 16,
+   "autor_sapl": 28,
+   "nome_completo": "JOSENILDO DO NASCIMENTO",
+   "nome_parlamentar": "Josenildo Ceará",
+   "partido_sigla": "PT",
+   "partido_nome": "Partido dos Trabalhadores",
+   "filiacao_desde": "2019-06-13",
+   "profissao": "Servidor público",
+   "escolaridade": "Superior completo",
+   "biografia": "Josenildo do Nascimento, conhecido como Josenildo Ceará, é natural de Batayporã e mudou-se para Nova Andradina em 2007. Formado em Letras. Servidor efetivo da Câmara. Eleito vereador pelo PT em 2020, com 210 votos, e reeleito em 2024. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "cearadopt@novaandradina.ms.leg.br",
+   "foto": "./vereadores/josenildo-ceara.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/16/whatsapp_image_2025-10-23_at_10.54.13_1.jpeg",
+   "votos_tse": 596,
+   "votos_sapl": 596,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": null,
+   "cargo_mesa_periodo": null,
+   "cargo_mesa_fonte": null,
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/16",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "marcia-lobo",
+   "sapl_id": 20,
+   "autor_sapl": 26,
+   "nome_completo": "MARCIA BATISTA LOBO GRIGOLO",
+   "nome_parlamentar": "Márcia Lobo",
+   "partido_sigla": "PODE",
+   "partido_nome": "Podemos",
+   "filiacao_desde": "2024-03-23",
+   "profissao": "Servidora pública",
+   "escolaridade": "Superior completo",
+   "biografia": "Márcia Batista Lobo Grigolo é natural de Batayporã e chegou a Nova Andradina em 1972. Formada em Gestão Pública, trabalhou como assessora e chefe de gabinete na Câmara. É 1ª vice-presidente na sessão legislativa de 2026, conforme o SAPL. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "marcialobo@novaandradina.ms.leg.br",
+   "foto": "./vereadores/marcia-lobo.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/20/71ce190f-aa74-4002-8985-e017d888a272.jpeg",
+   "votos_tse": 541,
+   "votos_sapl": 541,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": "1ª vice-presidente",
+   "cargo_mesa_periodo": "Sessão legislativa de 2026 da 16ª legislatura (2025–2028), conforme SAPL",
+   "cargo_mesa_fonte": "https://sapl.novaandradina.ms.leg.br/api/parlamentares/composicaomesa/",
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/20",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "naleu-da-casa-verde",
+   "sapl_id": 33,
+   "autor_sapl": 56,
+   "nome_completo": "NALEU CAVALCANTE",
+   "nome_parlamentar": "Naleu da Casa Verde",
+   "partido_sigla": "PSDB",
+   "partido_nome": "Partido da Social Democracia Brasileira",
+   "filiacao_desde": "2011-10-07",
+   "profissao": "Profissional autônomo",
+   "escolaridade": "Ensino médio completo",
+   "biografia": "Naleu Cavalcante, conhecido como Naleu da Casa Verde, é natural de Nova Andradina e formado em técnico contábil. Eleito vereador pelo PSDB em 2024, para o primeiro mandato. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "naleu@novaandradina.ms.leg.br",
+   "foto": "./vereadores/naleu-da-casa-verde.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/33/120002190171.jpeg",
+   "votos_tse": 388,
+   "votos_sapl": 388,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": null,
+   "cargo_mesa_periodo": null,
+   "cargo_mesa_fonte": null,
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/33",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "luciano-leal",
+   "sapl_id": 28,
+   "autor_sapl": 57,
+   "nome_completo": "LUCIANO LEAL DE SOUSA",
+   "nome_parlamentar": "Professor Luciano Leal",
+   "partido_sigla": "PODE",
+   "partido_nome": "Podemos",
+   "filiacao_desde": "2024-04-04",
+   "profissao": "Servidor público municipal",
+   "escolaridade": "Pós-graduação lato sensu",
+   "biografia": "Luciano Leal de Sousa, conhecido como Professor Luciano Leal, nasceu em Presidente Venceslau (SP) e reside em Nova Andradina desde 1997. Servidor público, formado em Administração, com pós-graduação em gestão empresarial, recursos humanos e docência. É 2º secretário na sessão legislativa de 2026, conforme o SAPL. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "lucianoleal@novaandradina.ms.leg.br",
+   "foto": "./vereadores/luciano-leal.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/28/whatsapp_image_2025-11-12_at_08.31.58.jpeg",
+   "votos_tse": 793,
+   "votos_sapl": 793,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": "2º secretário",
+   "cargo_mesa_periodo": "Sessão legislativa de 2026 da 16ª legislatura (2025–2028), conforme SAPL",
+   "cargo_mesa_fonte": "https://sapl.novaandradina.ms.leg.br/api/parlamentares/composicaomesa/",
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/28",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "quemuel-de-alencar",
+   "sapl_id": 31,
+   "autor_sapl": 53,
+   "nome_completo": "QUEMUEL DE ALENCAR FLORENTINO",
+   "nome_parlamentar": "Quemuel de Alencar",
+   "partido_sigla": "UNIÃO",
+   "partido_nome": "União Brasil",
+   "filiacao_desde": "2022-06-12",
+   "profissao": "Profissional autônomo",
+   "escolaridade": "Superior completo",
+   "biografia": "Quemuel de Alencar Florentino é natural de Dourados. Eleito vereador pelo União Brasil para o terceiro mandato. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "quemuel@novaandradina.ms.leg.br",
+   "foto": "./vereadores/quemuel-de-alencar.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/31/center_49b00af3-d752-4471-9ff9-10ce46124143.jpg",
+   "votos_tse": 803,
+   "votos_sapl": 803,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": null,
+   "cargo_mesa_periodo": null,
+   "cargo_mesa_fonte": null,
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/31",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "willian-moraes",
+   "sapl_id": 32,
+   "autor_sapl": 52,
+   "nome_completo": "WILLIAN DA SILVA MORAES",
+   "nome_parlamentar": "Willian Moraes",
+   "partido_sigla": "REPUBLICANOS",
+   "partido_nome": "Republicanos",
+   "filiacao_desde": "2023-08-09",
+   "profissao": "Professor",
+   "escolaridade": "Superior completo",
+   "biografia": "Willian da Silva Moraes é natural de Batayporã e chegou a Nova Andradina em 1997. Servidor da rede municipal de ensino, formado em Educação Física, com pós-graduação em coordenação pedagógica. Atuou na Gerência de Esporte e Lazer e como diretor-presidente da FUNAEL até março de 2024. Eleito vereador pelo Republicanos em 2024, para o primeiro mandato. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "willianmoraes@novaandradina.ms.leg.br",
+   "foto": "./vereadores/willian-moraes.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/32/sem_titulo.jpg",
+   "votos_tse": 682,
+   "votos_sapl": 682,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": null,
+   "cargo_mesa_periodo": null,
+   "cargo_mesa_fonte": null,
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/32",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  },
+  {
+   "slug": "wilson-almeida",
+   "sapl_id": 22,
+   "autor_sapl": 30,
+   "nome_completo": "WILSON ALMEIDA DA SILVA",
+   "nome_parlamentar": "Wilson Almeida",
+   "partido_sigla": "UNIÃO",
+   "partido_nome": "União Brasil",
+   "filiacao_desde": "2024-04-02",
+   "profissao": "Servidor público",
+   "escolaridade": "Ensino médio completo",
+   "biografia": "Wilson Almeida da Silva é natural de Nova Andradina. Servidor público, reeleito vereador pelo União Brasil para o terceiro mandato. Texto resumido da biografia publicada no SAPL, sem dados de familiares.",
+   "email_institucional": "wilson.almeida@novaandradina.ms.leg.br",
+   "foto": "./vereadores/wilson-almeida.jpg",
+   "foto_fonte": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/parlamentar/22/wilson-almeida-13123.jpg",
+   "votos_tse": 580,
+   "votos_sapl": 580,
+   "votos_nota": null,
+   "legislatura": "16ª legislatura (2025–2028)",
+   "mandato_inicio": "2025-01-01",
+   "mandato_fim": "2028-12-31",
+   "cargo_mesa": null,
+   "cargo_mesa_periodo": null,
+   "cargo_mesa_fonte": null,
+   "sapl_url": "https://sapl.novaandradina.ms.leg.br/parlamentar/22",
+   "situacao": "conferido",
+   "atualizado_em": ""
+  }
+ ],
+ "subsidios": [
+  {
+   "id": "resolucao-01-2024",
+   "valor_centavos": 990000,
+   "vigencia_inicio": "2025-01-01",
+   "vigencia_fim": "2028-12-31",
+   "fundamento": "Resolução nº 01, de 22 de maio de 2024, que fixou o subsídio dos vereadores para a legislatura 2025–2028.",
+   "fonte_nome": "Relatório do controle interno da Câmara — 1º quadrimestre de 2025",
+   "fonte_url": "https://www.novaandradina.ms.leg.br/transparencia/arquivo/controle-interno/relatorio-1o-quadrimestre-de-2025",
+   "orgao": "Câmara Municipal de Nova Andradina",
+   "publicado_em": "2024-05-22",
+   "consultado_em": "2026-12-20",
+   "observacao": "Valor mensal estabelecido. Não é o valor líquido pago, nem inclui descontos, 13º ou férias. O relatório informa que a despesa com remuneração dos vereadores até abril de 2025 totalizou R$ 514.800,00. Descontos individualizados não foram localizados.",
+   "situacao": "conferido"
+  }
+ ],
+ "normas_diaria": [
+  {
+   "id": "lei-1858-2025-dentro-ms",
+   "titulo": "Diária de vereador dentro de Mato Grosso do Sul — desde 07/04/2025",
+   "valor_centavos": 99000,
+   "fundamento": "Lei nº 1.858, de 04/04/2025, publicada em 07/04/2025, conforme tabela oficial de diárias da Câmara. Antes, pela Lei nº 1.776/2023, o valor era R$ 847,34. Retorno no mesmo dia tem desconto de 50%.",
+   "fonte_nome": "Câmara Municipal de Nova Andradina — Tabela das Diárias",
+   "fonte_url": "https://www.novaandradina.ms.leg.br/transparencia/arquivo/diarias/tabela-das-diarias/",
+   "situacao": "pendente",
+   "observacao": "O sistema de legislação indica a Lei nº 1.858/2025 com status “Alterada”; a alteração posterior não foi identificada e a tabela oficial continua exibindo este valor como vigente. Valor da norma não é diária paga a uma pessoa."
+  },
+  {
+   "id": "lei-1858-2025-fora-estado",
+   "titulo": "Diária de vereador fora do Estado (mais de 250 km) ou internacional — desde 07/04/2025",
+   "valor_centavos": 123750,
+   "fundamento": "Lei nº 1.858, de 04/04/2025: valor fora do Estado corresponde ao valor interno acrescido de 25%, conforme tabela oficial de diárias da Câmara. Antes, pela Lei nº 1.776/2023, era R$ 1.059,18.",
+   "fonte_nome": "Câmara Municipal de Nova Andradina — Tabela das Diárias",
+   "fonte_url": "https://www.novaandradina.ms.leg.br/transparencia/arquivo/diarias/tabela-das-diarias/",
+   "situacao": "pendente",
+   "observacao": "Mesma ressalva da alteração posterior não identificada. Valor da norma não é diária paga a uma pessoa."
+  },
+  {
+   "id": "lei-1107-2013-base",
+   "titulo": "Lei-base das diárias da Câmara",
+   "valor_centavos": null,
+   "fundamento": "Lei nº 1.107/2013 é a lei-base citada na página de diárias da Câmara, ao lado das Leis nº 1.704/2022, 1.776/2023 e 1.858/2025. A redação consolidada vigente não foi verificada artigo a artigo nesta atualização.",
+   "fonte_nome": "Câmara Municipal de Nova Andradina — Transparência: Diárias",
+   "fonte_url": "https://www.novaandradina.ms.leg.br/transparencia/diarias-2",
+   "situacao": "pendente",
+   "observacao": "Limites mensais/anuais e prazos de prestação de contas devem ser conferidos no texto consolidado oficial antes de qualquer afirmação."
+  }
+ ],
+ "diarias": [],
+ "recursos": [],
+ "proposicoes_locais": [],
+ "diarias_resumo": {
+  "periodo": "Legislatura 2025–2028 — anos de 2025 e 2026 até 20/12/2026",
+  "consultado_em": "2026-12-20",
+  "fontes": {
+   "empenhos": {
+    "nome": "Portal da Transparência Betha da Câmara — consulta Despesas de Diárias e Viagens (empenhos), filtro cargo=VEREADOR, consultada em 20/12/2026; dados atualizados em 18/12/2026 21:48",
+    "url": "https://transparencia.betha.cloud/#/g8W2Erf-PDWAlWuD2fif9w==/consulta/413731"
+   },
+   "quantidades": {
+    "nome": "Portal da Transparência Betha da Câmara — consulta Diárias (quantidades previstas), filtro cargo=VEREADOR, consultada em 20/12/2026; dados atualizados em 09/12/2026 15:11",
+    "url": "https://transparencia.betha.cloud/#/g8W2Erf-PDWAlWuD2fif9w==/consulta/413833"
+   },
+   "camara_diarias": {
+    "nome": "Câmara Municipal de Nova Andradina — Transparência: Diárias",
+    "url": "https://www.novaandradina.ms.leg.br/transparencia/diarias-2"
+   },
+   "tabela": {
+    "nome": "Câmara Municipal de Nova Andradina — Tabela das Diárias",
+    "url": "https://www.novaandradina.ms.leg.br/transparencia/arquivo/diarias/tabela-das-diarias/"
+   },
+   "controle_interno": {
+    "nome": "Câmara Municipal de Nova Andradina — Relatório de Controle Interno nº 002/2025 (2º quadrimestre de 2025)",
+    "url": "https://www.novaandradina.ms.leg.br/transparencia/arquivo/controle-interno/relatorio-2o-quadrimestre-de-2025/"
+   }
+  },
+  "como_reproduzir": "Na consulta de empenhos do Betha: FILTROS → CARGO DO CREDOR = VEREADOR → DATA DO EMPENHO de 01/01/2025 até 20/12/2026 → FILTRAR. Na consulta de diárias estruturadas: FILTROS → ANO 2025 e 2026 → CARGO = VEREADOR → FILTRAR. A lista integral de cada empenho/registro está nessas consultas públicas; ela não foi transcrita para esta página.",
+  "totais": [
+   {
+    "periodo": "2025",
+    "empenhos": 160,
+    "pago_inicial_centavos": 44336678,
+    "anulado_centavos": 1039500,
+    "pago_atual_centavos": 43297178,
+    "registros_estruturados": 163,
+    "diarias_previstas": 470,
+    "nota": "Empenhos e valores confirmados na consulta de empenhos. Registros estruturados de 2025 derivados: 342 no biênio menos 179 em 2026. Diárias previstas de 2025 derivadas: 983 no biênio menos 513 em 2026."
+   },
+   {
+    "periodo": "2026 até 20/12",
+    "empenhos": 177,
+    "pago_inicial_centavos": 52494750,
+    "anulado_centavos": 198000,
+    "pago_atual_centavos": 52296750,
+    "registros_estruturados": 179,
+    "diarias_previstas": 513,
+    "nota": "Empenhos e valores de 2026 derivados por subtração exata (biênio menos 2025). Registros e diárias previstas de 2026 confirmados na consulta estruturada."
+   },
+   {
+    "periodo": "2025 a 20/12/2026",
+    "empenhos": 337,
+    "pago_inicial_centavos": 96831428,
+    "anulado_centavos": 1237500,
+    "pago_atual_centavos": 95593928,
+    "registros_estruturados": 342,
+    "diarias_previstas": 983,
+    "nota": "Duas consultas públicas diferentes: 337 empenhos na consulta de despesas e 342 registros na consulta estruturada de diárias — divergência de 5 registros que o portal não explica. Empenho não é o mesmo que quantidade de diárias: um empenho pode reunir várias diárias."
+   }
+  ],
+  "por_vereador": [
+   {
+    "slug": "adelar-belo",
+    "nome_betha": "Adelar Belo",
+    "diarias_previstas_2025": 44,
+    "diarias_previstas_2026": 47,
+    "diarias_previstas_total": 91,
+    "pago_atual_2025_centavos": 4270404,
+    "pago_atual_2026_centavos": 4851000,
+    "pago_atual_total_centavos": 9121404,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "alemao-da-semente",
+    "nome_betha": "Alessandro Moreira Chaves",
+    "diarias_previstas_2025": 47,
+    "diarias_previstas_2026": 49,
+    "diarias_previstas_total": 96,
+    "pago_atual_2025_centavos": 4270404,
+    "pago_atual_2026_centavos": 4950000,
+    "pago_atual_total_centavos": 9220404,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "deildo-piscineiro",
+    "nome_betha": "Edeildo Gonçalves dos Santos",
+    "diarias_previstas_2025": 39,
+    "diarias_previstas_2026": 41,
+    "diarias_previstas_total": 80,
+    "pago_atual_2025_centavos": 3407936,
+    "pago_atual_2026_centavos": 4158000,
+    "pago_atual_total_centavos": 7565936,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "fabio-zanata",
+    "nome_betha": "Fabio Zanata",
+    "diarias_previstas_2025": 13,
+    "diarias_previstas_2026": 21,
+    "diarias_previstas_total": 34,
+    "pago_atual_2025_centavos": 1361250,
+    "pago_atual_2026_centavos": 2202750,
+    "pago_atual_total_centavos": 3564000,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "gabriela-delgado",
+    "nome_betha": "Gabriela Carneiro Delgado",
+    "diarias_previstas_2025": 54,
+    "diarias_previstas_2026": 48,
+    "diarias_previstas_total": 102,
+    "pago_atual_2025_centavos": 4538872,
+    "pago_atual_2026_centavos": 4851000,
+    "pago_atual_total_centavos": 9389872,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "dito-machado",
+    "nome_betha": "José Benedito de Oliveira Machado",
+    "diarias_previstas_2025": 22,
+    "diarias_previstas_2026": 43,
+    "diarias_previstas_total": 65,
+    "pago_atual_2025_centavos": 2178000,
+    "pago_atual_2026_centavos": 4257000,
+    "pago_atual_total_centavos": 6435000,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "josenildo-ceara",
+    "nome_betha": "Josenildo do Nascimento",
+    "diarias_previstas_2025": 46.5,
+    "diarias_previstas_2026": 42,
+    "diarias_previstas_total": 88.5,
+    "pago_atual_2025_centavos": 4390372,
+    "pago_atual_2026_centavos": 4356000,
+    "pago_atual_total_centavos": 8746372,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "luciano-leal",
+    "nome_betha": "Luciano Leal de Sousa",
+    "diarias_previstas_2025": 32.5,
+    "diarias_previstas_2026": 42,
+    "diarias_previstas_total": 74.5,
+    "pago_atual_2025_centavos": 2972920,
+    "pago_atual_2026_centavos": 4257000,
+    "pago_atual_total_centavos": 7229920,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "marcia-lobo",
+    "nome_betha": "Marcia Batista Lobo Grigolo",
+    "diarias_previstas_2025": 48.5,
+    "diarias_previstas_2026": 47,
+    "diarias_previstas_total": 95.5,
+    "pago_atual_2025_centavos": 4489372,
+    "pago_atual_2026_centavos": 4752000,
+    "pago_atual_total_centavos": 9241372,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "naleu-da-casa-verde",
+    "nome_betha": "Naleu Cavalcante",
+    "diarias_previstas_2025": 45,
+    "diarias_previstas_2026": 47,
+    "diarias_previstas_total": 92,
+    "pago_atual_2025_centavos": 4340872,
+    "pago_atual_2026_centavos": 4752000,
+    "pago_atual_total_centavos": 9092872,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "quemuel-de-alencar",
+    "nome_betha": "Quemuel de Alencar Florentino",
+    "diarias_previstas_2025": 2,
+    "diarias_previstas_2026": 0,
+    "diarias_previstas_total": 2,
+    "pago_atual_2025_centavos": 169468,
+    "pago_atual_2026_centavos": 0,
+    "pago_atual_total_centavos": 169468,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "willian-moraes",
+    "nome_betha": "Willian da Silva Moraes",
+    "diarias_previstas_2025": 30.5,
+    "diarias_previstas_2026": 40,
+    "diarias_previstas_total": 70.5,
+    "pago_atual_2025_centavos": 2566436,
+    "pago_atual_2026_centavos": 4158000,
+    "pago_atual_total_centavos": 6724436,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   },
+   {
+    "slug": "wilson-almeida",
+    "nome_betha": "Wilson Almeida da Silva",
+    "diarias_previstas_2025": 46,
+    "diarias_previstas_2026": 46,
+    "diarias_previstas_total": 92,
+    "pago_atual_2025_centavos": 4340872,
+    "pago_atual_2026_centavos": 4752000,
+    "pago_atual_total_centavos": 9092872,
+    "nota_derivado": "Valor pago de 2026 derivado por subtração exata (biênio menos 2025); quantidade de diárias previstas de 2025 derivada (biênio menos 2026). Meia-diária reflete desconto de 50% por retorno no mesmo dia."
+   }
+  ],
+  "anulacoes_2025": [
+   {
+    "empenho": 143,
+    "data_empenho": "2025-05-19",
+    "slug": "alemao-da-semente",
+    "nome_betha": "Alessandro Moreira Chaves",
+    "destino_finalidade": "Campo Grande/MS, 19–23/05/2025, curso “Desafios Atuais e Futuros…”",
+    "pago_inicial_centavos": 396000,
+    "anulado_centavos": 297000,
+    "pago_atual_centavos": 99000
+   },
+   {
+    "empenho": 147,
+    "data_empenho": "2025-05-23",
+    "slug": "gabriela-delgado",
+    "nome_betha": "Gabriela Carneiro Delgado",
+    "destino_finalidade": "Campo Grande/MS, 26–30/05/2025, curso técnico Executivo/Legislativo",
+    "pago_inicial_centavos": 396000,
+    "anulado_centavos": 297000,
+    "pago_atual_centavos": 99000
+   },
+   {
+    "empenho": 121,
+    "data_empenho": "2025-04-22",
+    "slug": "marcia-lobo",
+    "nome_betha": "Marcia Batista Lobo Grigolo",
+    "destino_finalidade": "Campo Grande/MS, curso técnico Executivo/Legislativo",
+    "pago_inicial_centavos": 297000,
+    "anulado_centavos": 198000,
+    "pago_atual_centavos": 99000
+   },
+   {
+    "empenho": 146,
+    "data_empenho": "2025-05-23",
+    "slug": "josenildo-ceara",
+    "nome_betha": "Josenildo do Nascimento",
+    "destino_finalidade": "Campo Grande/MS, 26–30/05/2025, curso técnico",
+    "pago_inicial_centavos": 396000,
+    "anulado_centavos": 99000,
+    "pago_atual_centavos": 297000
+   },
+   {
+    "empenho": 190,
+    "data_empenho": "2025-06-24",
+    "slug": "wilson-almeida",
+    "nome_betha": "Wilson Almeida da Silva",
+    "destino_finalidade": "Campo Grande/MS, 24–27/06/2025, curso técnico",
+    "pago_inicial_centavos": 297000,
+    "anulado_centavos": 99000,
+    "pago_atual_centavos": 198000
+   },
+   {
+    "empenho": 195,
+    "data_empenho": "2025-06-26",
+    "slug": "fabio-zanata",
+    "nome_betha": "Fabio Zanata",
+    "destino_finalidade": "Foz do Iguaçu/PR, 26–27/06/2025, 58º Congresso Nacional da ABIPEM",
+    "pago_inicial_centavos": 123750,
+    "anulado_centavos": 49500,
+    "pago_atual_centavos": 74250
+   }
+  ],
+  "anulado_2026": {
+   "anulado_centavos": 198000,
+   "nota": "Total anulado de 2026 derivado por subtração exata. Vereador, empenho e motivo não foram identificados na consulta realizada."
+  },
+  "avisos": [
+   "Anulação é registro contábil no portal. Ela não prova, sozinha, devolução em dinheiro: comprovante de depósito ou restituição não foi localizado publicamente.",
+   "Solicitação ou autorização individual de cada diária: não localizada publicamente nas buscas realizadas (Câmara, Betha, SAPL, Diário Oficial e controle interno). No detalhamento amostrado no Betha consta “Documentos relacionados 0” e fundamento legal “-”.",
+   "Prestação de contas ou relatório de viagem de cada diária: não localizada publicamente nas buscas realizadas.",
+   "Controle interno: auditoria de julho/2025 sobre excesso de diárias recomendou restituição do que excedesse 50% do subsídio (R$ 4.950,00/mês sobre subsídio de R$ 9.900,00). O relatório quadrimestral não nomeia vereadores nem valores, e o Relatório de Auditoria Interna nº 002/2025 não foi localizado publicamente. Relação causal com as anulações de 2025 não está provada documentalmente.",
+   "Quantidade escrita na descrição de um empenho nem sempre bate com a quantidade estruturada e o valor no portal. Para quantidade de diárias, a consulta estruturada é a referência usada aqui.",
+   "Ordem alfabética, sem nota de mérito: valor maior ou menor não é, por si só, irregularidade nem desempenho."
+  ]
+ },
+ "despesas_casa": {
+  "periodo": "2025 e 2026 até 18/12/2026 (corte dos dados Betha); folha por competência até 12/2026 publicada em 19/12/2026",
+  "fontes": {
+   "betha": {
+    "nome": "Betha — Portal da Transparência da Câmara",
+    "url": "https://transparencia.betha.cloud/#/g8W2Erf-PDWAlWuD2fif9w=="
+   },
+   "execucao": {
+    "nome": "Betha — Execução Detalhada das Despesas",
+    "url": "https://transparencia.betha.cloud/#/g8W2Erf-PDWAlWuD2fif9w==/consulta/175076"
+   },
+   "orcamentarias": {
+    "nome": "Betha — Despesas Orçamentárias",
+    "url": "https://transparencia.betha.cloud/#/g8W2Erf-PDWAlWuD2fif9w==/consulta/59878"
+   },
+   "pessoal": {
+    "nome": "Betha — Despesas com Pessoal",
+    "url": "https://transparencia.betha.cloud/#/g8W2Erf-PDWAlWuD2fif9w==/consulta/59886"
+   },
+   "folha": {
+    "nome": "Betha — Folha de Pagamento",
+    "url": "https://transparencia.betha.cloud/#/g8W2Erf-PDWAlWuD2fif9w==/agrupador/59875"
+   },
+   "credor": {
+    "nome": "Betha — Despesas por Credor",
+    "url": "https://transparencia.betha.cloud/#/g8W2Erf-PDWAlWuD2fif9w==/consulta/59879"
+   },
+   "camara_transp": {
+    "nome": "Câmara — Transparência",
+    "url": "https://www.novaandradina.ms.leg.br/transparencia"
+   },
+   "licitacoes": {
+    "nome": "Câmara — Licitações e contratos",
+    "url": "https://www.novaandradina.ms.leg.br/transparencia/licitacoes-e-contratos/"
+   },
+   "controle": {
+    "nome": "Câmara — Controle interno, 2º quadrimestre de 2025",
+    "url": "https://www.novaandradina.ms.leg.br/transparencia/arquivo/controle-interno/relatorio-2o-quadrimestre-de-2025/"
+   },
+   "balanco": {
+    "nome": "Câmara — Balanço Geral",
+    "url": "https://www.novaandradina.ms.leg.br/transparencia/arquivo/balanco-geral/"
+   },
+   "gestao2024": {
+    "nome": "Câmara — Relatório de Gestão 2024",
+    "url": "https://www.novaandradina.ms.leg.br/transparencia/arquivo/balanco-geral/relatorio-gestao-2024/"
+   },
+   "impacto": {
+    "nome": "SAPL — estimativa de impacto orçamentário-financeiro",
+    "url": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/documentoacessorio/2026/1096/estimativa_de_impacto_orcamentario_financeiro_ferias.docx_assinado.pdf"
+   },
+   "publicidade": {
+    "nome": "Câmara — publicidade, dezembro de 2025",
+    "url": "https://www.novaandradina.ms.leg.br/transparencia/arquivo/arquivos/2025/publicidade-dezembro-de-2025/at_download/file"
+   },
+   "sanesul": {
+    "nome": "PNCP — Sanesul, inexigibilidade 2026",
+    "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15487762000131/compras/2026/20/arquivos/1"
+   },
+   "materiais": {
+    "nome": "PNCP — materiais de limpeza, higiene e alimentos 2026",
+    "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15487762000131/compras/2026/4/arquivos/9"
+   },
+   "veiculo": {
+    "nome": "PNCP — documento do veículo oficial",
+    "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15487762000131/compras/2026/12/arquivos/2"
+   },
+   "baixa": {
+    "nome": "Diário Oficial — baixa de bens inservíveis 2026",
+    "url": "https://pmna.ms.gov.br/api/media/diario-oficial/edicoes/1792419278659-p2jl1l6q3ws.pdf?download=1"
+   },
+   "jardinagem": {
+    "nome": "Diário Oficial — jardinagem 2025",
+    "url": "https://cdn2.publicacoesmunicipais.inf.br//uploads/official_diary/nova-andradina/file/6322/Edição_2137_DE_29-08-2025.pdf"
+   }
+  },
+  "totais": [
+   {
+    "consulta": "Execução Detalhada",
+    "liquidado_pago_centavos": 1959643519,
+    "empenho_bruto_centavos": 2036848417,
+    "registros": 808,
+    "fonte": "execucao"
+   },
+   {
+    "consulta": "Despesas por Credor",
+    "liquidado_pago_centavos": 1959821873,
+    "empenho_bruto_centavos": null,
+    "registros": 148,
+    "nota": "148 registros ano-credor.",
+    "fonte": "credor"
+   },
+   {
+    "consulta": "Despesas Orçamentárias",
+    "liquidado_pago_centavos": 1960118873,
+    "empenho_bruto_centavos": 1973471723,
+    "registros": null,
+    "nota": "Empenhado atualizado/saldo, não empenho bruto.",
+    "fonte": "orcamentarias"
+   }
+  ],
+  "divergencia": "As três consultas do Betha divergem no liquidado/pago 2025+2026; diferença máxima de R$ 4.753,54. Não escolhemos silenciosamente um único total. 2025 fechado: liquidado/pago R$ 9.574.348,57. 2026 até 18/12 não é ano fechado; folha mensal e subsídio de dezembro aparentemente ainda não estavam empenhados no corte.",
+  "folha_servidores": {
+   "total_centavos": 1327396480,
+   "2025_centavos": 633302760,
+   "2026_centavos": 694093720,
+   "vencimentos_2025_centavos": 547480287,
+   "patronais_2025_centavos": 85822473,
+   "nota": "Despesa de pessoal de servidores sem vereadores, com encargos patronais INSS/PREVINA. Não é remuneração bruta nem líquida. Em 2026 os empenhos localizados iam até 08/12/2026; dezembro mensal deve elevar o total. Inativos/pensionistas incluídos nas despesas com pessoal a partir de 2025; separação exata nas linhas Betha não confirmada.",
+   "dezembro_2026": {
+    "bruta_sem_eletivos_centavos": 50564271,
+    "liquida_sem_eletivos_centavos": 40920181,
+    "rgps_sem_eletivos_centavos": 4749366,
+    "nota": "Competência 12/2026, derivado dos vínculos sem eletivos. Encargos da coluna são RGPS; efetivos aparecem com zero, logo RPPS/PREVINA não está nessa coluna. Soma anual bruta/líquida por vínculo não localizada nessa consulta."
+   },
+   "limites": "RGF 3º quadrimestre/2025: despesa com pessoal ativo R$ 8.049.027,21; 2,43% da RCL; limite máximo 6%. Folha art. 29-A em 2025: R$ 7.190.802,48, 49,51% do duodécimo repassado, limite 70%. Projeção 2026 não é resultado final."
+  },
+  "vereadores_pessoal_centavos": 326039961,
+  "categorias_2025": [
+   [
+    "Vencimentos servidores (319011 Administração)",
+    5474802.87
+   ],
+   [
+    "Subsídio vereadores (319011 Ação Legislativa)",
+    1715999.61
+   ],
+   [
+    "Obrigações patronais Administração (319013)",
+    858224.73
+   ],
+   [
+    "Outros serviços de terceiros PJ Administração (339039)",
+    733513.0
+   ],
+   [
+    "Diárias Ação Legislativa (339014)",
+    432971.78
+   ],
+   [
+    "Consultoria (339035)",
+    154828.2
+   ],
+   [
+    "Material de consumo Administração (339030)",
+    128689.82
+   ],
+   [
+    "Equipamentos/material permanente (449052)",
+    61763.9
+   ],
+   [
+    "Diárias Administração (339014)",
+    13554.66
+   ]
+  ],
+  "categorias_2026": [
+   [
+    "Manter Atividades — pessoal/encargos (3190)",
+    6940937.2,
+    6940937.2
+   ],
+   [
+    "Manter Atividades — outras correntes (3390)",
+    1005625.22,
+    898583.28
+   ],
+   [
+    "Manter Atividades — investimentos (4490)",
+    146438.74,
+    119952.18
+   ],
+   [
+    "Pagar Subsídio vereadores (3190)",
+    1544400.0,
+    1544400.0
+   ],
+   [
+    "Pagar Subsídio vereadores (3390) — composição não confirmada",
+    522967.5,
+    522967.5
+   ]
+  ],
+  "categorias_nota": "Estrutura mudou: 2025 detalhado por elemento/ação; 2026 consolidado por grupo/ação. Comparação direta por elemento é limitada. Linha 3390 da ação de subsídio em 2026 não foi rotulada integralmente como diárias sem confirmação da composição. Auxílio-alimentação 2025 com execução zero apesar de dotação é anomalia a verificar, não prova de ausência de benefício.",
+  "fornecedores": [
+   [
+    "Comuniart Comunicação & Marketing",
+    274465.13,
+    275507.96,
+    "Publicidade"
+   ],
+   [
+    "Jeanne Saldanha Advocacia",
+    154828.2,
+    161911.53,
+    "Consultoria/jurídico"
+   ],
+   [
+    "Energisa MS",
+    96925.66,
+    91788.68,
+    "Energia elétrica"
+   ],
+   [
+    "Cledenir Alves da Silva (CNPJ)",
+    95168.87,
+    null,
+    "Natureza não confirmada"
+   ],
+   [
+    "Usinova Equipamentos Industriais",
+    94524.04,
+    null,
+    "Ar-condicionado/manutenção"
+   ],
+   [
+    "Andre Mirandola Ltda.",
+    38419.32,
+    48645.0,
+    "Informática/equipamentos"
+   ],
+   [
+    "Q.I. Propaganda & Marketing",
+    null,
+    64607.36,
+    "Cobertura audiovisual"
+   ],
+   [
+    "TML Comércio e Serviços",
+    null,
+    62162.0,
+    "Provável mobiliário, sem reconciliação completa"
+   ],
+   [
+    "Leis Ltda.",
+    null,
+    41420.0,
+    "Legislação/consolidação"
+   ],
+   [
+    "Servicecom Eletrônicos",
+    null,
+    28682.32,
+    "Telefonia/videomonitoramento"
+   ]
+  ],
+  "fornecedores_nota": "Valores pagos por ano na consulta Despesas por Credor. Câmara (folha interna), INSS e PREVINA não são fornecedores comerciais. Credor com pago zero não é gasto pago. Natureza de Cledenir Alves da Silva, TML detalhado, Gente Seguradora e Banco do Brasil não confirmada.",
+  "licitacoes": {
+   "parcial": "Controle interno até o 2º quadrimestre de 2025: 18 contratações homologadas, R$ 245.856,47 (compra direta 2/R$ 10.278,50; dispensa 1/R$ 1.551,27; dispensa eletrônica 11/R$ 171.820,97; inexigibilidade 3/R$ 27.805,73; pregão eletrônico 1/R$ 34.400,00). Contagem e soma completas 2025–2026 por modalidade não foram localizadas/conferidas — parcial, não total.",
+   "exemplos": [
+    [
+     "Jardinagem 2025–2026 (Mult Carros Ltda.)",
+     "Contrato R$ 20.388,00 em 12 parcelas",
+     "jardinagem"
+    ],
+    [
+     "Sanesul água/esgoto 2026",
+     "Inexigibilidade homologada R$ 5.600,02; total pago anual não localizado",
+     "sanesul"
+    ],
+    [
+     "Materiais de limpeza/higiene/alimentos 2026",
+     "Valor previsto total R$ 21.013,97 em parecer contábil PNCP",
+     "materiais"
+    ],
+    [
+     "Pregão Eletrônico 005/2026 mobiliário",
+     "Estimado R$ 119.164,92; homologado R$ 92.051,60 segundo agregador PNCP — estimado ≠ homologado ≠ pago",
+     "licitacoes"
+    ],
+    [
+     "Solutions limpeza do plenário 2026",
+     "Homologado/empenhado R$ 13.494,70; pago até o corte R$ 6.747,35",
+     "credor"
+    ]
+   ]
+  },
+  "patrimonio": "Investimentos/equipamentos: 2025 R$ 61.763,90; 2026 empenhado R$ 146.438,74 e liquidado/pago R$ 119.952,18. Referência 2024: bens permanentes saldo final R$ 1.294.273,76. Inventário analítico, saldo patrimonial, depreciação e baixas com valores de 2025/2026 não localizados. Resolução nº 05/2026 dispôs sobre baixa/transferência de bens inservíveis; anexo e valores não localizados.",
+  "veiculo": "Veículo oficial identificado: Fiat Strada Volcano, placa SLW2C87, frota institucional. Revisões identificadas: R$ 1.551,27 em 2025 e R$ 1.481,31 pagos em 2026 (Grandourados Veículos). Frota completa, quilometragem, abastecimentos e total anual de combustível não localizados. Seguro veicular não confirmado.",
+  "comunicacao": [
+   [
+    "Comuniart — publicidade",
+    549973.09
+   ],
+   [
+    "Q.I. Propaganda — cobertura audiovisual 2026",
+    64607.36
+   ],
+   [
+    "Leis Ltda. — legislação/consolidação 2026",
+    41420.0
+   ],
+   [
+    "Servicecom — telefonia/videomonitoramento 2026",
+    28682.32
+   ]
+  ],
+  "comunicacao_nota": "Soma apenas dos itens identificados acima: R$ 685.120,71. Não é total da categoria comunicação; pode haver gráfica, publicações oficiais, sistemas/software e telefonia não abertos.",
+  "manutencao": "Usinova ar-condicionado/manutenção: R$ 94.524,04 pagos em 2025. Solutions limpeza plenário: pago R$ 6.747,35 até o corte. Jardinagem: contrato R$ 20.388,00. Energisa: R$ 96.925,66 em 2025 e R$ 91.788,68 em 2026. Locação Nova Casa Verde: registro de R$ 3.036,00; total anual não confirmado. Itens podem se sobrepor entre seções — não somar mecanicamente.",
+  "limites": [
+   "Total anual de combustível, frota completa, quilometragem e abastecimentos: não localizados.",
+   "Inventário/saldo patrimonial 2025–2026: não localizado.",
+   "Contagem e soma completas de licitações/contratos 2025–2026 por modalidade: não localizadas.",
+   "Abertura completa de outras despesas correntes 2026 por elemento: não localizada.",
+   "Reconciliação duodécimo recebido × despesa executada × devoluções × saldo: não localizada. Divergência interna de R$ 500.000,00 no duodécimo jan–ago/2025 do controle interno, não explicada.",
+   "Devoluções/destinações do duodécimo citadas em fontes indexadas não foram somadas aos empenhos sem reconciliação contábil primária."
+  ]
+ },
+ "recursos_casos": [
+  {
+   "id": "recapeamento-camila",
+   "titulo": "Recapeamento — Camila Jara / Ministério das Cidades",
+   "valor_centavos": 105391300,
+   "estagio": "recebido_aplicado",
+   "vereadores": [
+    "josenildo-ceara"
+   ],
+   "objeto": "Pavimentação/drenagem/recapeamento em diversas ruas; contrato total R$ 1.325.631,91 com contrapartida municipal de R$ 271.718,91.",
+   "detalhe": "Pago em nov/2026 segundo site da deputada; contratado (Contrato 96/2026, JN Construtora). Conclusão da obra não localizada. Articulação política relatada (pedido de Josenildo Ceará) ≠ autoria formal da emenda, atribuída por agregadores à Comissão de Desenvolvimento Urbano (emenda 202550230001).",
+   "fontes": [
+    {
+     "nome": "Camila Jara — recapeamento Nova Andradina",
+     "url": "https://camilajara.com.br/nova-andradina-tera-ruas-recapeadas-com-recursos-enviados-pela-deputada-camila-jara/"
+    },
+    {
+     "nome": "Transparência Política — emenda 202550230001",
+     "url": "https://www.transparenciapolitica.com.br/emendas/202550230001"
+    }
+   ]
+  },
+  {
+   "id": "andefi-soraya",
+   "titulo": "Sede da ANDEFI — Soraya Thronicke",
+   "valor_centavos": 50000000,
+   "estagio": "recebido_aplicado",
+   "vereadores": [
+    "marcia-lobo"
+   ],
+   "objeto": "Sede própria da ANDEFI, 152 m², inaugurada em 07/12/2026. Total R$ 650 mil com R$ 150 mil municipais.",
+   "detalhe": "Aplicado/inaugurado. Interlocução de Márcia Lobo via Pedro Caravina. Apoio de impositivas municipais a uniformes/ar-condicionado/fisioterapia citado sem valores localizados.",
+   "fontes": [
+    {
+     "nome": "Prefeitura — inauguração da sede da ANDEFI",
+     "url": "https://www.pmna.ms.gov.br/noticias/inauguracao-da-sede-propria-da-andefi-marca-avanco-na-inclusao-em-nova-andradina"
+    },
+    {
+     "nome": "Dia a Dia MS — interlocução Câmara/ANDEFI",
+     "url": "https://diaadiams.vercel.app/noticias/nova-sede-da-andefi-reune-investimentos-e-apoio-institucional-da-camara-municipal-3131ca"
+    }
+   ]
+  },
+  {
+   "id": "mara-100",
+   "titulo": "Saúde — Mara Caseiro (estadual)",
+   "valor_centavos": 10000000,
+   "estagio": "recebido_aplicado",
+   "vereadores": [
+    "gabriela-delgado",
+    "fabio-zanata",
+    "luciano-leal",
+    "willian-moraes"
+   ],
+   "objeto": "Pedido: custeio de exames. Aplicação anunciada: 50% equipamentos de fisioterapia, 50% equipamentos do Centro de Apoio ao Paciente em Recuperação Domiciliar.",
+   "detalhe": "Depositado na conta da Prefeitura até 28/04/2026 (Indicação 505/2025). Compra/entrega final não localizada.",
+   "fontes": [
+    {
+     "nome": "SAPL — Indicação 505/2025",
+     "url": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/materialegislativa/2025/4462/ind_505_gabriela_fabio_luciano_willian.pdf"
+    },
+    {
+     "nome": "Câmara — notícias (depósito noticiado em 28/04/2026)",
+     "url": "https://www.novaandradina.ms.leg.br/institucional/noticias/agregador?b_start%3Aint=360"
+    }
+   ]
+  },
+  {
+   "id": "camila-saude-750",
+   "titulo": "Hospital Regional — Camila Jara (saúde)",
+   "valor_centavos": 75000000,
+   "estagio": "relatado",
+   "vereadores": [
+    "josenildo-ceara",
+    "adelar-belo"
+   ],
+   "objeto": "Pedido: novo prédio administrativo do Hospital Regional Francisco Dantas Maniçoba, liberando espaço para ala pediátrica (Indicação 298/2025).",
+   "detalhe": "Depósito relatado em 06/05/2026 por imprensa local citando Ceará. Vínculo documental depósito↔indicação, número da emenda, empenho e aplicação final não localizados. Por isso fica separado do total sólido e não é somado como recebido comprovado.",
+   "fontes": [
+    {
+     "nome": "SAPL — Indicação 298/2025",
+     "url": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/materialegislativa/2025/4084/ind_298_ceara_adelar.pdf"
+    },
+    {
+     "nome": "Coluna Retratos — depósito relatado",
+     "url": "https://www.colunaretratos.com.br/noticia/hospital-regional-recebe-investimento-para-ampliar-conforto-e-humanizacao-no-atendimento"
+    }
+   ]
+  },
+  {
+   "id": "ped-soraya-2mi",
+   "titulo": "Pedido a Soraya Thronicke — saúde",
+   "valor_centavos": 200000000,
+   "estagio": "pedido",
+   "vereadores": [
+    "marcia-lobo",
+    "luciano-leal"
+   ],
+   "objeto": "Indicação 357/2025, aprovada em 15/07/2025.",
+   "detalhe": "Recebimento não localizado até 20/12/2026. Não confundir com os R$ 500 mil da ANDEFI. Pedido não é recurso recebido.",
+   "fontes": [
+    {
+     "nome": "SAPL — Indicação 357/2025",
+     "url": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/materialegislativa/2025/4172/ind_357_marcia_luciano.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ped-beto-1mi",
+   "titulo": "Pedido a Beto Pereira — saúde",
+   "valor_centavos": 100000000,
+   "estagio": "pedido",
+   "vereadores": [
+    "marcia-lobo"
+   ],
+   "objeto": "Indicação 179/2025.",
+   "detalhe": "Recebimento não localizado. Requerimento 119/2026 ainda buscava esclarecer destinado × recebido; resposta não localizada.",
+   "fontes": [
+    {
+     "nome": "Câmara — Indicação 179/2025",
+     "url": "https://www.novaandradina.ms.leg.br/institucional/noticias/indicacao-solicita-r-1-milhao-em-emenda-parlamentar-para-reforco-da-saude-publica-em-nova-andradina"
+    },
+    {
+     "nome": "Câmara — Requerimento 119/2026",
+     "url": "https://www.novaandradina.ms.leg.br/institucional/noticias/pedido-de-informacoes-busca-esclarecer-destinacao-e-execucao-de-recursos-para-a-saude"
+    }
+   ]
+  },
+  {
+   "id": "ped-dagoberto-900",
+   "titulo": "Pedido a Dagoberto Nogueira Filho — unidade móvel",
+   "valor_centavos": 90000000,
+   "estagio": "pedido",
+   "vereadores": [
+    "deildo-piscineiro"
+   ],
+   "objeto": "Unidade móvel médico-odontológica + van para equipes até Nova Casa Verde (Indicação 362/2026).",
+   "detalhe": "Recebimento não localizado até 20/12/2026.",
+   "fontes": [
+    {
+     "nome": "Dia a Dia MS — Indicação 362/2026",
+     "url": "https://diaadiams.vercel.app/noticias/vereador-solicita-r-900-mil-para-unidade-movel-de-saude-e-transporte-de-equipes-f10483"
+    }
+   ]
+  },
+  {
+   "id": "ped-mara-360",
+   "titulo": "Pedido a Mara Caseiro — campo Casa Verde",
+   "valor_centavos": 36000000,
+   "estagio": "pedido",
+   "vereadores": [
+    "gabriela-delgado",
+    "fabio-zanata",
+    "naleu-da-casa-verde",
+    "luciano-leal",
+    "willian-moraes"
+   ],
+   "objeto": "Vestiários/arquibancadas do campo de Nova Casa Verde (Indicação 365/2025, reiterada pela 56/2026).",
+   "detalhe": "Reiteração sugere pendência; recebimento/indeferimento não localizados.",
+   "fontes": [
+    {
+     "nome": "SAPL — Indicação 365/2025",
+     "url": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/materialegislativa/2025/4186/ind_365_gabriela_fabio_naleu_luciano_willian.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ped-caravina-150",
+   "titulo": "Pedido a Pedro Caravina — quadra Centro da Juventude",
+   "valor_centavos": 15000000,
+   "estagio": "pedido",
+   "vereadores": [
+    "marcia-lobo"
+   ],
+   "objeto": "Quadra poliesportiva 13×17 m no Centro da Juventude Olívio Paro Dan (Indicação 373/2026).",
+   "detalhe": "Recebimento não localizado até 20/12/2026.",
+   "fontes": [
+    {
+     "nome": "Dia a Dia MS — Indicação 373/2026",
+     "url": "https://diaadiams.vercel.app/noticias/centro-da-juventude-pode-ganhar-quadra-poliesportiva-com-investimento-de-r-150-mil-45f8e9"
+    }
+   ]
+  },
+  {
+   "id": "ped-adelar-varios",
+   "titulo": "Pedidos de Adelar Belo sem valor localizado",
+   "valor_centavos": null,
+   "estagio": "pedido",
+   "vereadores": [
+    "adelar-belo"
+   ],
+   "objeto": "Feira do Produtor Casa Verde (Ind. 174/2025); quadras cobertas P.A. Teijin (Ind. 191/2025); placas solares em 66 poços comunitários (Ind. 585/2025); pátio EE Luís Cláudio Josué (Ind. 182/2025).",
+   "detalhe": "Sem valores expressos localizados. Resposta da Prefeitura à Ind. 585/2025 reforçando o pedido não prova recebimento.",
+   "fontes": [
+    {
+     "nome": "SAPL — Indicação 585/2025",
+     "url": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/materialegislativa/2025/4721/ind_585_adelar.pdf"
+    },
+    {
+     "nome": "SAPL — Indicação 174/2025",
+     "url": "https://sapl.novaandradina.ms.leg.br/media/sapl/public/materialegislativa/2025/3876/ind_174_adelar.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ped-outros",
+   "titulo": "Outros pedidos sem valor localizado",
+   "valor_centavos": null,
+   "estagio": "pedido",
+   "vereadores": [
+    "alemao-da-semente",
+    "quemuel-de-alencar",
+    "dito-machado",
+    "wilson-almeida",
+    "willian-moraes",
+    "marcia-lobo"
+   ],
+   "objeto": "Unidade da PM em Nova Casa Verde (Ind. 147/2025); ultrassonografia Hospital Regional e uniformes/laboratório (Ind. 117/2025 e 145/2025); mobiliário EM Antônio Joaquim de Moura Andrade (Ind. 539/2025); cascalho para assentamentos (Ind. 50/2026); ônibus universitários (Ind. 305/2026).",
+   "detalhe": "Recebimento não localizado até 20/12/2026. Articulações só em reuniões/viagens sem documento público podem não ter sido capturadas.",
+   "fontes": [
+    {
+     "nome": "Câmara — Indicação 147/2025",
+     "url": "https://www.novaandradina.ms.leg.br/institucional/noticias/intervencao-viaria-e-construcao-de-unidade-da-pm-atendem-demandas-de-nova-casa-verde"
+    },
+    {
+     "nome": "Câmara — indicações a Roberto Hashioka",
+     "url": "https://www.novaandradina.ms.leg.br/institucional/noticias/bancada-do-uniao-brasil-na-camara-de-nova-andradina-solicita-emenda-parlamentar-ao-deputado-roberto-hashioka"
+    }
+   ]
+  },
+  {
+   "id": "imp-qualivida",
+   "titulo": "Impositivas municipais 2026 — Centro de Hemodiálise/Qualivida",
+   "valor_centavos": 15500000,
+   "estagio": "impositiva",
+   "vereadores": [
+    "alemao-da-semente",
+    "deildo-piscineiro",
+    "dito-machado",
+    "fabio-zanata",
+    "gabriela-delgado",
+    "luciano-leal",
+    "marcia-lobo",
+    "willian-moraes",
+    "wilson-almeida"
+   ],
+   "objeto": "R$ 155 mil indicados no exercício de 2026 (Alemão R$ 25 mil; Deildo R$ 10 mil; Dito Machado R$ 10 mil; Fábio Zanata R$ 20 mil; Gabriela R$ 10 mil; Luciano Leal R$ 10 mil; Márcia Lobo R$ 20 mil; Willian Moraes R$ 40 mil; Wilson Almeida R$ 10 mil).",
+   "detalhe": "Obra física concluída; atendimentos previstos para o 1º semestre de 2027. Empenho/pagamento individual de cada valor não localizado. Não somar ao recurso externo recebido.",
+   "fontes": [
+    {
+     "nome": "Dia a Dia MS — Centro de Hemodiálise",
+     "url": "https://diaadiams.vercel.app/noticias/centro-de-hemodialise-de-nova-andradina-avanca-com-participacao-do-legislativo-3db2f1"
+    },
+    {
+     "nome": "Prefeitura — Qualivida fase final",
+     "url": "https://www.pmna.ms.gov.br/noticias/qualivida-terapia-renal-entra-na-fase-final-para-atender-pacientes-de-nova-andradina-e-regiao"
+    }
+   ]
+  },
+  {
+   "id": "imp-equipamentos",
+   "titulo": "Impositiva municipal — equipamentos entregues em 17/12/2026",
+   "valor_centavos": 3000000,
+   "estagio": "impositiva",
+   "vereadores": [
+    "alemao-da-semente",
+    "gabriela-delgado",
+    "marcia-lobo"
+   ],
+   "objeto": "20 cadeiras de rodas adultas + 10 nebulizadores portáteis ao Centro de Apoio ao Paciente em Recuperação Domiciliar.",
+   "detalhe": "Entregue em 17/12/2026; divisão individual entre os três vereadores não informada.",
+   "fontes": [
+    {
+     "nome": "Prefeitura — emenda de R$ 30 mil, equipamentos",
+     "url": "https://www.pmna.ms.gov.br/noticias/emenda-de-r-30-mil-viabiliza-novos-equipamentos-para-centro-de-apoio-ao-paciente-em-recuperacao-domiciliar"
+    }
+   ]
+  },
+  {
+   "id": "imp-adelar-loa2026",
+   "titulo": "Impositivas LOA 2026 — destinações de Adelar Belo no anexo",
+   "valor_centavos": 18000000,
+   "estagio": "impositiva",
+   "vereadores": [
+    "adelar-belo"
+   ],
+   "objeto": "Hospital Regional R$ 40 mil; ESF Casa Verde R$ 40 mil; COOPAFORTE R$ 30 mil; Fundação Educativa de Comunicação R$ 20 mil; Fundação Pio XII R$ 20 mil; Festa do Agricultor R$ 10 mil; APM EM Prof. Delmiro Salvione Bonin R$ 20 mil.",
+   "detalhe": "Anexo original da LOA 2026 lido ao vivo. Destinação aprovada em lei ≠ empenho/pagamento comprovado. Não se extrapola cota uniforme nem total geral daí.",
+   "fontes": [
+    {
+     "nome": "Câmara — Lei 1.940/2025 LOA, anexo de emendas",
+     "url": "https://www.novaandradina.ms.leg.br/transparencia/arquivo/emendas-impositivas/Lei%201940-2025%20LOA.pdf"
+    },
+    {
+     "nome": "Câmara — Emendas Impositivas",
+     "url": "https://www.novaandradina.ms.leg.br/transparencia/emendas-impositivas"
+    }
+   ]
+  }
+ ],
+ "recursos_resumo": {
+  "solido_centavos": 165391300,
+  "relatado_centavos": 75000000,
+  "nota": "Recebido/aplicado sólido = 3 casos externos com articulação comprovada de vereador da legislatura atual. O caso relatado de R$ 750 mil fica separado. Pedidos sem recebimento comprovado nunca são somados ao recebido. Impositivas municipais são outra natureza e também não entram no total externo. Totais agregados de agregadores federais divergem e não identificam o vereador articulador; não são prova de articulação.",
+  "impositivas_base": "Emendas impositivas municipais existem: Lei Orgânica, art. 135-A (Emenda nº 36/2023) — até 2% da RCL do exercício anterior, metade para saúde, execução obrigatória ressalvados impedimentos. Total geral aprovado, cota uniforme por vereador e empenhos/pagamentos por autor não foram localizados — principal lacuna.",
+  "fontes_base": [
+   {
+    "nome": "Câmara — Emendas Impositivas",
+    "url": "https://www.novaandradina.ms.leg.br/transparencia/emendas-impositivas"
+   },
+   {
+    "nome": "Lei Orgânica — Emenda nº 36/2023, art. 135-A",
+    "url": "https://www.novaandradina.ms.leg.br/leis/legislacao-municipal/emenda-a-lei-organica-no-36-de-05-de-julho-de-2023/@@download/file/emenda_lei_oganica_36_dig_0001.pdf"
+   }
+  ]
+ }
+}
