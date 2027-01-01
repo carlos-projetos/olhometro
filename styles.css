@@ -46,3 +46,16 @@ input,select,textarea{border-color:#c8d4e6;border-radius:12px}input:focus,select
 @media(max-width:760px){.hero{padding:22px 18px;border-radius:18px}.painel-filtros{top:64px}.bar-row{grid-template-columns:1fr auto;gap:4px 10px}.bar-track{grid-column:1/-1;order:3}.bar-name{font-size:13px}.bar-value{font-size:13px}.grid.g3,.grid.g2{grid-template-columns:1fr}.card{padding:15px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
+
+/* Gate 8 — acessibilidade e leitura honesta (01/01/2027) */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:#10243f;padding:12px 18px;font-weight:800;z-index:99;border-radius:0 0 12px 0}
+.skip:focus{left:0}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b7791f;outline-offset:2px}
+main:focus{outline:none}
+.kicker{color:#7a5510}.muted{color:#46505e}.fonte{color:#46505e;font-size:14px}
+nav a{min-height:44px;display:inline-flex;align-items:center}
+.aviso-retrato{background:#fff8e6;border:2px solid #b7791f;border-radius:14px;padding:14px 16px;margin:16px 0;color:#3d2c05}
+details.tabela-alt{margin-top:14px}details.tabela-alt summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+table.dados{border-collapse:collapse;width:100%;margin-top:8px}table.dados th,table.dados td{border:1px solid #c8d4e6;padding:8px;text-align:left}table.dados td.num{text-align:right;font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

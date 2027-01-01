@@ -18,8 +18,8 @@ const ESTAGIO={recebido_aplicado:"Recebido/aplicado comprovado",relatado:"Depós
 function graficoBarras(linhas,aria){const max=Math.max(...linhas.map(x=>x.valor),1);return `<div class="chart" role="img" aria-label="${esc(aria)}">${linhas.map(x=>`<div class="bar-row" title="${esc(x.nome)}: ${brl(x.valor)}"><span class="bar-name">${esc(x.nome)}</span><span class="bar-track"><span class="bar-fill" style="width:${Math.max(1.5,x.valor/max*100).toFixed(1)}%"></span></span><span class="bar-value">${brl(x.valor)}</span></div>`).join("")}</div>`;}
 const qtd=n=>Number(n).toLocaleString("pt-BR",{maximumFractionDigits:1});
 function diariaDoVereador(slug){return DR()?.por_vereador.find(x=>x.slug===slug);}
-function fontesDiarias(){const f=DR().fontes;return `<p class="fonte">Fontes públicas: <a href="${esc(f.empenhos.url)}" target="_blank" rel="noreferrer">Betha — empenhos de diárias</a> · <a href="${esc(f.quantidades.url)}" target="_blank" rel="noreferrer">Betha — diárias estruturadas (quantidades)</a> · <a href="${esc(f.camara_diarias.url)}" target="_blank" rel="noreferrer">Câmara — Transparência: Diárias</a></p>`;}
-function graficoDiarias(ano="todos"){const dr=DR();const linhas=dr.por_vereador.map(x=>{const v=DB.vereadores.find(y=>y.slug===x.slug);const pago=ano==="2025"?x.pago_atual_2025_centavos:ano==="2026"?x.pago_atual_2026_centavos:x.pago_atual_total_centavos;const q=ano==="2025"?x.diarias_previstas_2025:ano==="2026"?x.diarias_previstas_2026:x.diarias_previstas_total;return{slug:x.slug,nome:v?.nome_parlamentar||x.nome_betha,pago,q};}).sort((a,b)=>a.nome.localeCompare(b.nome,"pt-BR"));const max=Math.max(...linhas.map(x=>x.pago),1);return `<div class="chart" role="img" aria-label="Gráfico de barras, em ordem alfabética, do valor pago atual de diárias por vereador no período selecionado">${linhas.map(x=>`<a class="bar-row" href="#/vereadores/${x.slug}" data-link title="${esc(x.nome)}: ${brl(x.pago)} · ${qtd(x.q)} diária(s) prevista(s)"><span class="bar-name">${esc(x.nome)}</span><span class="bar-track"><span class="bar-fill" style="width:${Math.max(1.5,x.pago/max*100).toFixed(1)}%"></span></span><span class="bar-value">${brl(x.pago)}</span></a>`).join("")}</div><p class="muted">Barras em ordem alfabética, sem ranking. Toque ou clique num nome para abrir o perfil.</p>${fontesDiarias()}`;}
+function fontesDiarias(){const f=DR().fontes;return `<p class="fonte">Retrato conferido em 20/12/2026 — o portal pode ter mudado depois disso. Fontes públicas: <a href="${esc(f.empenhos.url)}" target="_blank" rel="noreferrer">Betha — empenhos de diárias</a> · <a href="${esc(f.quantidades.url)}" target="_blank" rel="noreferrer">Betha — diárias estruturadas (quantidades)</a> · <a href="${esc(f.camara_diarias.url)}" target="_blank" rel="noreferrer">Câmara — Transparência: Diárias</a></p>`;}
+function graficoDiarias(ano="todos"){const dr=DR();const linhas=dr.por_vereador.map(x=>{const v=DB.vereadores.find(y=>y.slug===x.slug);const pago=ano==="2025"?x.pago_atual_2025_centavos:ano==="2026"?x.pago_atual_2026_centavos:x.pago_atual_total_centavos;const q=ano==="2025"?x.diarias_previstas_2025:ano==="2026"?x.diarias_previstas_2026:x.diarias_previstas_total;return{slug:x.slug,nome:v?.nome_parlamentar||x.nome_betha,pago,q};}).sort((a,b)=>a.nome.localeCompare(b.nome,"pt-BR"));const max=Math.max(...linhas.map(x=>x.pago),1);return `<div class="chart" aria-hidden="true">${linhas.map(x=>`<a class="bar-row" href="#/vereadores/${x.slug}" data-link tabindex="-1" title="${esc(x.nome)}: ${brl(x.pago)} · ${qtd(x.q)} diária(s) prevista(s)"><span class="bar-name">${esc(x.nome)}</span><span class="bar-track"><span class="bar-fill" style="width:${Math.max(1.5,x.pago/max*100).toFixed(1)}%"></span></span><span class="bar-value">${brl(x.pago)}</span></a>`).join("")}</div><p class="muted">Barras em ordem alfabética, sem ranking.</p><details class="tabela-alt"><summary>Ver os mesmos valores em tabela (acessível por leitor de tela)</summary><table class="dados"><caption>Valor pago atual de diárias por vereador, ordem alfabética, retrato de 20/12/2026</caption><thead><tr><th scope="col">Vereador</th><th scope="col">Valor pago atual</th><th scope="col">Diárias previstas</th></tr></thead><tbody>${linhas.map(x=>`<tr><th scope="row"><a href="#/vereadores/${x.slug}" data-link>${esc(x.nome)}</a></th><td class="num">${brl(x.pago)}</td><td class="num">${qtd(x.q)}</td></tr>`).join("")}</tbody></table></details>${fontesDiarias()}`;}
 async function sapl(path){const r=await fetch("https://sapl.novaandradina.ms.leg.br"+path,{headers:{accept:"application/json"}});if(!r.ok)throw new Error("SAPL respondeu "+r.status);return r.json();}
 async function materias({ano,tipo,autor,q,page=1}){const p=new URLSearchParams({page_size:15,page,o:"-data_apresentacao"});if(ano)p.set("ano",ano);if(tipo)p.set("tipo",tipo);if(autor)p.set("autores",autor);if(q&&q.trim().length>=3)p.set("ementa__icontains",q.trim());const d=await sapl("/api/materia/materialegislativa/?"+p);return{itens:d.results||[],total:d.pagination?.total_entries??0,paginas:d.pagination?.total_pages??1,page:d.pagination?.page??page};}
 function materiaCard(m){const t=TIPOS[m.tipo]||["MAT","Matéria legislativa"];const autores=(m.autores||[]).map(id=>AUTORES[id]||`Autor cadastrado no SAPL (nº ${id})`);
@@ -27,7 +27,8 @@ return `<article class="card"><span class="selo">${esc(t[0])}</span><span class=
 <h3>${esc(m.__str__||"Matéria legislativa")}</h3><p>${esc(m.ementa||"")}</p><p class="muted">Apresentação: ${dataBr(m.data_apresentacao)} · Autores: ${esc(autores.join(", ")||"não informados")}</p>
 <p><a href="https://sapl.novaandradina.ms.leg.br/materia/${m.id}" target="_blank" rel="noreferrer"><strong>Ver no SAPL</strong></a>${m.texto_original?` · <a href="${esc(String(m.texto_original).replace("http://","https://"))}" target="_blank" rel="noreferrer">Texto original</a>`:""}</p></article>`;}
 function rotaAtual(){const bruto=location.hash.replace(/^#/,"")||"/";const [path,query=""]=bruto.split("?");return{path:path.replace(/\/$/,"")||"/",params:new URLSearchParams(query)};}
-function navAtivo(){const atual="#"+rotaAtual().path;document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("ativo",a.getAttribute("href")===atual||(a.getAttribute("href")==="#/vereadores"&&atual.startsWith("#/vereadores"))));}
+function navAtivo(){const atual="#"+rotaAtual().path;document.querySelectorAll("nav a").forEach(a=>{const on=a.getAttribute("href")===atual||(a.getAttribute("href")==="#/vereadores"&&atual.startsWith("#/vereadores"));a.classList.toggle("ativo",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});}
+const avisoRetrato=()=>`<p class="aviso-retrato"><strong>Como ler:</strong> diárias, despesas e recursos abaixo são um <strong>retrato conferido em 20/12/2026</strong> nas fontes citadas — não atualizam sozinhos. Só a atuação legislativa é consultada no SAPL ao abrir. O que está escrito “não localizado” é lacuna da fonte pública até essa data, não valor zero nem prova de inexistência.</p>`;
 function go(url){const destino=url.startsWith("#")?url:"#"+url;if(location.hash===destino)render();else location.hash=destino;}
 document.addEventListener("click",e=>{const a=e.target.closest("a[data-link]");if(a){e.preventDefault();$("#menu").classList.remove("aberto");go(a.getAttribute("href"));}});
 addEventListener("popstate",render);addEventListener("hashchange",render);
@@ -36,10 +37,10 @@ $("#busca-topo").onsubmit=e=>{e.preventDefault();go("/busca?q="+encodeURICompone
 
 async function paginaInicio(){
  app.innerHTML=`<section class="hero"><p class="kicker">Câmara Municipal de Nova Andradina</p><h1>Você sabe o que acontece na Câmara Municipal?</h1>
- <p class="lead">Consulte informações públicas sobre os vereadores, subsídios, diárias, atuação legislativa, recursos e emendas — e as outras despesas da Casa de Leis, incluindo folha de servidores sem vereadores.</p><div class="chips"><a href="#/diarias" data-link>Diárias com fonte</a><a href="#/atuacao" data-link>Matérias no SAPL</a><a href="#/vereadores" data-link>13 vereadores</a><a href="#/despesas" data-link>Despesas da Câmara</a><a href="#/recursos" data-link>Recursos e emendas</a><a href="#/sobre" data-link>Como ler os dados</a></div></section>
+ <p class="lead">Informações públicas sobre os vereadores e a Câmara, com fonte e data em cada bloco. Diárias aqui são só os <strong>totais pagos e anulados</strong> do portal Betha (retrato de 20/12/2026): solicitação, autorização e prestação de contas de cada viagem <strong>não foram localizadas</strong> na fonte pública. Em recursos e emendas, só 3 casos recebidos estão comprovados; pedidos ficam separados e o total das emendas impositivas por vereador <strong>não foi localizado</strong>.</p><div class="chips"><a href="#/diarias" data-link>Diárias: totais pagos (retrato 20/12/2026)</a><a href="#/atuacao" data-link>Matérias no SAPL</a><a href="#/vereadores" data-link>13 vereadores</a><a href="#/despesas" data-link>Despesas da Câmara</a><a href="#/recursos" data-link>Recursos e emendas</a><a href="#/sobre" data-link>Como ler os dados</a></div></section>
  <div class="grid g3" style="margin:20px 0">
- ${[["#/vereadores","Conheça os vereadores","Quem tem mandato, partido, mesa diretora e o que está documentado."],["#/diarias","Consulte as diárias","Totais pagos e anulados da legislatura atual, por vereador e ano, sempre com a fonte pública do Betha/Câmara."],["#/atuacao","Acompanhe a atuação legislativa","Projetos, indicações, requerimentos e moções no SAPL."],["#/recursos","Consulte recursos e emendas","Recebido comprovado separado de pedido e de relato. Pedido não é recurso recebido."],["#/despesas","Outras despesas da Casa de Leis","Folha de servidores sem vereadores, categorias, fornecedores, contratos, patrimônio e veículo — sempre com fonte pública Betha/Câmara."]].map(x=>`<a class="card" href="${x[0]}" data-link style="text-decoration:none"><h2>${x[1]}</h2><p class="muted">${x[2]}</p></a>`).join("")}</div>
- <h2>A Câmara em números</h2><p class="muted">Cada número traz período e fonte. O que não foi localizado fica escrito — não vira zero.</p><div class="grid g3" id="indicadores"><p>Consultando SAPL…</p></div>
+ ${[["#/vereadores","Conheça os vereadores","Quem tem mandato, partido, mesa diretora e o que está documentado."],["#/diarias","Diárias: o que a fonte mostra","Totais pagos e anulados por vereador e ano (Betha/Câmara, retrato de 20/12/2026). Solicitação, autorização e prestação de contas individuais não foram localizadas — está escrito na página, sem filtro vazio."],["#/atuacao","Acompanhe a atuação legislativa","Projetos, indicações, requerimentos e moções no SAPL."],["#/recursos","Recursos e emendas: 3 casos comprovados","Recebido comprovado separado de pedido e de relato. Pedido não é recurso recebido. Total e cota das impositivas por vereador não foram localizados na fonte pública."],["#/despesas","Outras despesas da Casa de Leis","Folha de servidores sem vereadores, categorias, fornecedores, contratos, patrimônio e veículo — sempre com fonte pública Betha/Câmara."]].map(x=>`<a class="card" href="${x[0]}" data-link style="text-decoration:none"><h2>${x[1]}</h2><p class="muted">${x[2]}</p></a>`).join("")}</div>
+ ${avisoRetrato()}<h2>A Câmara em números</h2><p class="muted">Cada número traz período e fonte. O que não foi localizado fica escrito — não vira zero.</p><div class="grid g3" id="indicadores"><p>Consultando SAPL…</p></div>
  <h2 style="margin-top:28px">Diárias em gráfico</h2><p class="muted">Valor pago atual por vereador, 2025 a 20/12/2026. Ordem alfabética.</p><article class="card chart-card">${graficoDiarias("todos")}</article><h2 style="margin-top:28px">Vereadores</h2><div class="grid g3">${DB.vereadores.slice(0,4).map(cardVereador).join("")}</div>
  <p class="muted">Ordem alfabética. O recorte da capa não indica importância nem desempenho.</p>`;
  let totalMat=NAO,detMat=NAO;
@@ -96,7 +97,8 @@ async function paginaVereador(slug){const v=DB.vereadores.find(x=>x.slug===slug)
 function paginaDiarias(){
  const dr=DR(),f=dr.fontes;
  app.innerHTML=`<p class="kicker">Módulo de diárias</p><h1>Diárias</h1>
- <p class="muted">Legislatura atual (2025–2028), anos de 2025 e 2026 até 20/12/2026. Cada total abaixo aponta a fonte pública onde ele pode ser conferido. Uma diária autorizada não é, automaticamente, uma diária paga nem uma viagem realizada. Ordem alfabética, sem nota de mérito.</p>
+ <p class="muted">Legislatura atual (2025–2028), anos de 2025 e 2026 até 20/12/2026. Cada total abaixo aponta a fonte pública onde ele pode ser conferido. Uma diária autorizada não é, automaticamente, uma diária paga nem uma viagem realizada. Ordem alfabética, sem nota de mérito.</p>${avisoRetrato()}
+ <p class="vazio"><strong>O que esta página não tem (não localizado até 20/12/2026):</strong> solicitação individual, autorização individual, prestação de contas/relatório de viagem e comprovante de devolução em dinheiro de cada diária — buscados na Câmara, no Portal Betha, no SAPL, no Diário Oficial e no controle interno. Por isso não há filtro para essas situações: seria promessa vazia. “Não localizado nas buscas feitas” não prova que o documento não exista em outro arquivo. No detalhamento amostrado no Betha consta “Documentos relacionados 0” e fundamento legal “-”.</p>
  ${fontesDiarias()}
  <h2>Totais da legislatura atual</h2><div class="grid g3">${dr.totais.map(t=>`<article class="card"><h3>${esc(t.periodo)}</h3>
  <p class="big">${brl(t.pago_atual_centavos)}</p><p>Valor pago atual, em ${t.empenhos} empenho(s) de vereadores.</p>
@@ -115,12 +117,8 @@ function paginaDiarias(){
  <label>Situação<select id="f-situacao">
  <option value="paga">Paga — valor pago atual e diárias previstas</option>
  <option value="anulada">Anulada — anulações identificadas</option>
- <option value="solicitada">Solicitada</option>
- <option value="autorizada">Autorizada</option>
- <option value="prestacao_apresentada">Prestação de contas apresentada</option>
- <option value="valor_devolvido">Valor devolvido</option>
  </select></label></div>
- <p><button class="btn sec" id="f-limpar" type="button">Limpar filtros</button> <span id="f-count" class="muted"></span></p>
+ <p><button class="btn sec" id="f-limpar" type="button">Limpar filtros</button> <span id="f-count" class="muted" role="status" aria-live="polite"></span></p>
  <div id="lista"></div>
  <h2 style="margin-top:28px">O que a norma informa</h2><div class="grid">${DB.normas_diaria.map(n=>`<article class="card"><h3>${esc(n.titulo)}</h3>
  <span class="selo">${esc(REV[n.situacao]||n.situacao)}</span><p class="big">${brl(n.valor_centavos)}</p><p>${esc(n.fundamento)}</p><p>${esc(n.observacao)}</p>${fonte(n.fonte_nome,n.fonte_url)}</article>`).join("")}</div>
@@ -158,11 +156,7 @@ function paginaDiarias(){
     +`<article class="card" style="margin-top:14px"><h3>Anulado em 2026 até 20/12</h3><p class="big">${brl(dr.anulado_2026.anulado_centavos)}</p>
     <p>${esc(dr.anulado_2026.nota)} Anulação contábil não prova devolução em dinheiro; comprovante de depósito/restituição não foi localizado publicamente.</p>${fonte(f.empenhos.nome,f.empenhos.url)}</article>`;
    return;}
-  const rotulos={solicitada:"Solicitação individual de cada diária",autorizada:"Autorização individual de cada diária",
-   prestacao_apresentada:"Prestação de contas ou relatório de viagem de cada diária",
-   valor_devolvido:"Comprovante de devolução em dinheiro"};
-  count.textContent="Nenhum registro retornado nesta situação: documento não localizado publicamente.";
-  lista.innerHTML=`<p class="vazio"><strong>${esc(rotulos[sit]||sit)}: não localizada publicamente</strong> nas buscas realizadas na Câmara, no Portal Betha, no SAPL, no Diário Oficial e no controle interno, até 20/12/2026. Isto é “não localizado nas buscas feitas”, não prova de que o documento não exista em outro arquivo. No detalhamento amostrado no Betha consta “Documentos relacionados 0” e fundamento legal “-”. Os valores pagos e anulados que o portal mostra estão nas situações “Paga” e “Anulada” deste filtro.</p>${fontesDiarias()}`;};
+  count.textContent="Situação não disponível nesta página.";lista.innerHTML="";};
  document.querySelectorAll("[data-chart-ano]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-chart-ano]").forEach(x=>x.classList.toggle("ativo",x===b));$("#grafico-diarias").innerHTML=graficoDiarias(b.dataset.chartAno);});
  ["f-vereador","f-ano","f-situacao"].forEach(id=>$("#"+id).onchange=draw);
  $("#f-limpar").onclick=()=>{$("#f-vereador").value="todos";$("#f-ano").value="todos";$("#f-situacao").value="paga";draw();};
@@ -190,13 +184,14 @@ async function paginaAtuacao(params){
  catch(e){const el=$("#resultado");if(el)el.innerHTML=`<p class="vazio">${NAO} (${esc(e.message)})</p>`;}}
 function cardRecurso(c){const nomes=c.vereadores.map(slug=>DB.vereadores.find(v=>v.slug===slug)?.nome_parlamentar||slug);
  return `<article class="card"><span class="selo">${esc(ESTAGIO[c.estagio]||c.estagio)}</span>
- <h3>${esc(c.titulo)}</h3><p class="big">${c.valor_centavos==null?"Valor não localizado":brl(c.valor_centavos)}</p>
+ <h3>${esc(c.titulo)}</h3><p class="big">${c.valor_centavos==null?"Valor não localizado na fonte pública até 20/12/2026":brl(c.valor_centavos)}</p>
  <p>${esc(c.objeto)}</p><p>${esc(c.detalhe)}</p>
  <p class="muted">Vereador(es): ${nomes.map((n,i)=>`<a href="#/vereadores/${c.vereadores[i]}" data-link>${esc(n)}</a>`).join(", ")}</p>
- ${c.fontes.map(f=>fonte(f.nome,f.url)).join("")}</article>`;}
+ <p class="fonte">Retrato conferido em 20/12/2026.</p>${c.fontes.map(f=>fonte(f.nome,f.url)).join("")}</article>`;}
 function paginaRecursos(){const R=DB.recursos_resumo;
  app.innerHTML=`<p class="kicker">Recursos e emendas</p><h1>Recursos e emendas</h1>
- <p class="muted">Pedido não é recurso recebido. Estágios separados: recebido/aplicado comprovado, depósito relatado sem vínculo documental, pedido sem recebimento localizado e emenda impositiva municipal. Nunca somamos pedido com recebido.</p>
+ <p class="muted">Pedido não é recurso recebido. Estágios separados: recebido/aplicado comprovado, depósito relatado sem vínculo documental, pedido sem recebimento localizado e emenda impositiva municipal. Nunca somamos pedido com recebido.</p>${avisoRetrato()}
+ <p class="vazio"><strong>Lacuna principal, na frente:</strong> o total geral aprovado das emendas impositivas municipais, a cota por vereador e os empenhos/pagamentos por autor <strong>não foram localizados</strong> na fonte pública até 20/12/2026. O que existe aqui são os casos documentados um a um, com fonte — não é a lista completa das emendas da cidade.</p>
  <div class="grid g3">
  <article class="card"><h3>Recebido/aplicado sólido</h3><p class="big">${brl(R.solido_centavos)}</p><p>3 casos externos com articulação comprovada de vereador da legislatura atual.</p></article>
  <article class="card"><h3>Depósito relatado (separado)</h3><p class="big">${brl(R.relatado_centavos)}</p><p>Camila Jara/saúde: vínculo documental com a Indicação 298/2025 não localizado. Não entra no total sólido.</p></article>
@@ -221,7 +216,7 @@ function paginaDespesas(){const dc=DC(),folha=dc.folha_servidores;
  const forn=dc.fornecedores.map(x=>({nome:x[0],valor:Math.round(((x[1]||0)+(x[2]||0))*100)}));
  app.innerHTML=`<p class="kicker">Casa de Leis · legislatura atual</p><h1>Outras despesas da Câmara</h1>
  <p class="muted">Folha de servidores sem vereadores, total de despesas, categorias, fornecedores, licitações e contratos (parcial), patrimônio, veículo e combustível, comunicação e manutenção. Período: ${esc(dc.periodo)}. Cada bloco aponta a fonte pública clicável Betha/Câmara.</p>
- <p class="fonte">Fontes públicas: <a href="${esc(dc.fontes.betha.url)}" target="_blank" rel="noreferrer">Betha — Portal da Transparência da Câmara</a> · <a href="${esc(dc.fontes.camara_transp.url)}" target="_blank" rel="noreferrer">Câmara — Transparência</a></p>
+ ${avisoRetrato()}<p class="fonte">Fontes públicas: <a href="${esc(dc.fontes.betha.url)}" target="_blank" rel="noreferrer">Betha — Portal da Transparência da Câmara</a> · <a href="${esc(dc.fontes.camara_transp.url)}" target="_blank" rel="noreferrer">Câmara — Transparência</a></p>
  <h2>Total de despesas — divergência entre consultas</h2>
  <div class="grid g3">${dc.totais.map(t=>`<article class="card"><h3>${esc(t.consulta)}</h3><p class="big">${brl(t.liquidado_pago_centavos)}</p>
  <p>Liquidado/pago 2025+2026${t.registros?` · ${t.registros} registro(s)`:""}.</p>
@@ -296,7 +291,7 @@ function paginaSobre(){const fontes=[
  <p>A atuação legislativa é lida na API pública do SAPL. Diárias entram com os totais conferidos no Portal da Transparência Betha da Câmara, sempre apontando a fonte pública; a lista de cada empenho fica na consulta oficial. Recursos e emendas separam recebido/aplicado comprovado, depósito relatado, pedido sem recebimento localizado e emenda impositiva municipal — pedido nunca é somado ao recebido.</p>
  <section class="card"><h2>Autoria</h2><p><strong>Idealizador e criador:</strong> Carlos Eduardo Azevedo Rodrigues</p>
  <p>Tecnólogo em Gestão da Tecnologia da Informação — UNIFRAN (2017)</p>
- <p>Iniciativa independente, educativa e não comercial de transparência cidadã.</p><p>Criado em 2025 · Atualizado em 20/12/2026</p></section>
+ <p>Iniciativa independente, educativa e não comercial de transparência cidadã.</p><p>Criado em 2025 · Dados locais: retrato conferido em 20/12/2026 · Página corrigida em 01/01/2027 (capa e filtros sem promessa vazia; fonte e data em cada bloco; acessibilidade)</p></section>
  <h2>Fontes prioritárias</h2><div class="grid">${fontes.map(f=>`<article class="card"><p>${esc(f[0])}</p>${fonte(f[1],f[2])}</article>`).join("")}</div>`;}
 
 function paginaSimples(titulo,corpo){app.innerHTML=`<h1>${titulo}</h1>${corpo}`;}
@@ -305,7 +300,9 @@ async function render(){navAtivo();scrollTo(0,0);
   DB.vereadores.sort((a,b)=>a.nome_parlamentar.localeCompare(b.nome_parlamentar,"pt-BR"));}
   catch(e){app.innerHTML=`<p class="vazio">Falha ao carregar os dados locais.</p>`;return;}}
  const {path,params}=rotaAtual();
- document.title="Olhômetro Digital — Nova Andradina";
+ const TITULOS={"/":"Início","/vereadores":"Vereadores","/diarias":"Diárias","/atuacao":"Atuação legislativa","/recursos":"Recursos e emendas","/despesas":"Despesas da Câmara","/busca":"Pesquisa","/sobre":"Sobre","/privacidade":"Privacidade","/correcoes":"Informar um erro"};
+ document.title=(TITULOS[path]||(path.startsWith("/vereadores/")?"Perfil do vereador":"Página"))+" — Olhômetro Digital, Nova Andradina";
+ requestAnimationFrame(()=>{const m=$("#app");if(m)m.focus({preventScroll:true});});
  if(path==="/")return paginaInicio();
  if(path==="/vereadores")return paginaVereadores();
  if(path.startsWith("/vereadores/"))return paginaVereador(decodeURIComponent(path.split("/")[2]));

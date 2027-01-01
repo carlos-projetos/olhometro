@@ -1,13 +1,25 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Olhômetro Digital — Nova Andradina</title><meta name="description" content="Informações públicas sobre vereadores, diárias, atuação legislativa e recursos em Nova Andradina–MS.">
 <meta property="og:title" content="Olhômetro Digital"><meta property="og:image" content="./og.jpg"><link rel="icon" href="./favicon.svg"><link rel="stylesheet" href="./styles.css"></head>
-<body><header><div class="wrap top"><a class="brand" href="#/" data-link><span class="eye">◉</span><span>OLHÔMETRO<small>DIGITAL</small></span></a><span class="city">Nova Andradina · MS</span>
-<form id="busca-topo"><input name="q" placeholder="Vereador, diária, despesa, emenda…" aria-label="Pesquisar"></form>
-<button id="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button></div>
-<nav id="menu" class="wrap"><a href="#/" data-link>Início</a><a href="#/vereadores" data-link>Vereadores</a><a href="#/diarias" data-link>Diárias</a><a href="#/atuacao" data-link>Atuação legislativa</a><a href="#/recursos" data-link>Recursos e emendas</a><a href="#/despesas" data-link>Despesas da Câmara</a><a href="#/sobre" data-link>Sobre</a></nav></header>
-<main id="app" class="wrap" aria-live="polite"><p>Carregando…</p></main>
+<body><a class="skip" href="#app">Pular para o conteúdo</a><header><div class="wrap top"><a class="brand" href="#/" data-link><span class="eye">◉</span><span>OLHÔMETRO<small>DIGITAL</small></span></a><span class="city">Nova Andradina · MS</span>
+<form id="busca-topo" role="search"><label class="sr-only" for="busca-q">Pesquisar vereador, diária, despesa ou emenda</label><input id="busca-q" name="q" type="search" placeholder="Vereador, diária, despesa, emenda…"></form>
+<button id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button></div>
+<nav id="menu" class="wrap" aria-label="Navegação principal"><a href="#/" data-link>Início</a><a href="#/vereadores" data-link>Vereadores</a><a href="#/diarias" data-link>Diárias</a><a href="#/atuacao" data-link>Atuação legislativa</a><a href="#/recursos" data-link>Recursos e emendas</a><a href="#/despesas" data-link>Despesas da Câmara</a><a href="#/sobre" data-link>Sobre</a></nav></header>
+<main id="app" class="wrap" tabindex="-1" aria-label="Conteúdo principal"><p>Carregando…</p></main>
+<section id="querido-diario" aria-labelledby="qd-titulo" class="wrap" style="padding-top:8px;padding-bottom:24px">
+<h2 id="qd-titulo">Diário Oficial — Querido Diário</h2>
+<p>Busca pública e gratuita nos diários oficiais municipais indexados pelo projeto Querido Diário (Open Knowledge Brasil). Se Nova Andradina ainda não estiver coberta ou a API estiver fora do ar, nada é inventado: confira sempre a edição original.</p>
+<form id="qd-form"><label for="qd-termo">Termo de busca</label> <input id="qd-termo" type="search" placeholder="Ex.: licitação, nomeação"> <button type="submit">Buscar</button></form>
+<ul id="qd-resultados" aria-live="polite"></ul></section>
+<script>
+document.getElementById('qd-form').addEventListener('submit',async e=>{e.preventDefault();const ul=document.getElementById('qd-resultados');ul.innerHTML='<li>Buscando…</li>';const termo=document.getElementById('qd-termo').value.trim();const url='https://api.queridodiario.ok.org.br/gazettes?territory_ids=5006200&size=10'+(termo?'&querystring='+encodeURIComponent(termo):'');try{const r=await fetch(url);if(!r.ok)throw new Error(r.status);const d=await r.json();const itens=d.gazettes||[];const escQD=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));ul.innerHTML=itens.length?itens.map(g=>{const u=/^https:\/\//.test(g.url||g.file_url||'')?(g.url||g.file_url):'#';return '<li><a href="'+escQD(u)+'" target="_blank" rel="noopener">'+escQD(g.date||'Edição')+'</a> '+escQD(g.excerpts?g.excerpts.join(' '):'')+'</li>'}).join(''):'<li>Nenhuma edição localizada para Nova Andradina nesta busca.</li>';}catch(err){ul.innerHTML='<li>API do Querido Diário indisponível agora. Tente depois ou busque em queridodiario.ok.org.br.</li>';}});
+</script>
 <footer><div class="wrap foot"><div><strong>OLHÔMETRO DIGITAL</strong><p>De olho no que acontece na sua cidade.<br>Informação pública. Dados oficiais. Tudo mais perto do cidadão.</p></div>
 <div class="flinks"><a href="#/sobre" data-link>Sobre o Olhômetro</a><a href="#/privacidade" data-link>Privacidade</a><a href="#/correcoes" data-link>Informar um erro</a></div>
 <div><p>Plataforma independente. Não é órgão da Câmara, não é partido e não classifica vereadores. Quando um dado não aparece, é porque a fonte ainda não foi localizada — não porque o valor seja zero.</p>
-<p class="autoria"><strong>Autoria:</strong> Carlos Eduardo Azevedo Rodrigues<br>Tecnólogo em Gestão da Tecnologia da Informação — UNIFRAN (2017)<br>Criado em 2025 · Atualizado em 20/12/2026</p></div></div></footer>
-<script src="./app.js"></script></body></html>
+<p class="autoria"><strong>Autoria:</strong> Carlos Eduardo Azevedo Rodrigues<br>Tecnólogo em Gestão da Tecnologia da Informação — UNIFRAN (2017)<br>Criado em 2025 · Dados locais: retrato conferido em 20/12/2026 (não atualizam sozinhos; só a atuação no SAPL é consultada ao abrir) · Página corrigida em 01/01/2027</p></div></div><p class="wrap fonte">Acessibilidade: navegação por teclado, foco visível e tabela alternativa ao gráfico de diárias. O avatar de Libras nesta página é automático (VLibras) e não substitui intérprete humano.</p></footer>
+<script src="./app.js"></script><!-- VLibras (gratuito, oficial) — avatar automático, não substitui intérprete humano -->
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>try{new window.VLibras.Widget('https://vlibras.gov.br/app');}catch(e){}</script>
+</body></html>

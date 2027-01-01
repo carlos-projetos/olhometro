@@ -28,6 +28,13 @@ Para publicar, envie **todos os arquivos desta pasta** para a raiz do repositór
 - `404.html` — compatibilidade com endereços antigos no GitHub Pages.
 - `METODOLOGIA.md` — método, limites, usabilidade, confiabilidade e testes.
 
+## Correção de 01/01/2027 (sem promessa vazia)
+
+- Capa reescrita: diárias são só totais pagos/anulados do Betha (retrato de 20/12/2026); solicitação, autorização e prestação de contas individuais não foram localizadas — dito na capa e na página de Diárias, sem filtro para situações sem documento.
+- Recursos e emendas: capa e página dizem na frente que só 3 casos recebidos estão comprovados e que total/cota das impositivas por vereador não foram localizados.
+- Fonte e data de corte junto de cada bloco; aviso de retrato nas páginas de dados.
+- Acessibilidade: pular para o conteúdo, foco visível e levado ao conteúdo a cada rota, `aria-current` no menu, tabela alternativa ao gráfico de diárias, contraste reforçado, avatar de Libras identificado como automático (não substitui intérprete humano).
+
 ## Fontes e limites
 
 A atuação legislativa é consultada na API pública do SAPL ao abrir a tela correspondente. Diárias, despesas, recursos e demais totais locais são um retrato de 20/12/2026, com fonte pública clicável nos blocos exibidos. Informação não localizada não é tratada como zero. Pedido de recurso não é somado como recurso recebido. Divergências entre fontes permanecem sinalizadas para conferência.
